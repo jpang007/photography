@@ -1,5 +1,5 @@
 // AUTO-GENERATED - DO NOT EDIT MANUALLY
-// Generated on: 2026-11-15T21:46:31.142Z
+// Generated on: 2026-11-20T03:32:26.211Z
 // Run 'node scripts/generate-photos.js' to regenerate
 
 export const S3_BASE_URL = 'https://jeremyjpangphotos.s3.us-east-2.amazonaws.com';
@@ -23,8 +23,8 @@ export const trips = [
     "name": "France",
     "year": "2026",
     "description": "France 2026",
-    "count": 62,
-    "coverImage": "https://jeremyjpangphotos.s3.us-east-2.amazonaws.com/gallery/france-2026/E5F29834-37A6-4AC0-A128-58E6AACC5AEE.jpg"
+    "count": 73,
+    "coverImage": "https://jeremyjpangphotos.s3.us-east-2.amazonaws.com/gallery/france-2026/DB1AA521-4FCC-49E8-BF87-C41E5E609D05_1_201_a-2.jpg"
   },
   {
     "id": "china-2026",
@@ -165,12 +165,100 @@ export const trips = [
 
 export const photos = [
   {
+    "id": "france-2026-db1aa521-4fcc-49e8-bf87-c41e5e609d05-1-201-a-2",
+    "src": "https://jeremyjpangphotos.s3.us-east-2.amazonaws.com/gallery/france-2026/DB1AA521-4FCC-49E8-BF87-C41E5E609D05_1_201_a-2.jpg",
+    "alt": "DB1AA521 4FCC 49E8 BF87 C41E5E609D05 1 201 a 2",
+    "trip": "france-2026",
+    "filename": "DB1AA521-4FCC-49E8-BF87-C41E5E609D05_1_201_a-2.jpg",
+    "uploadedAt": "2026-11-20T03:32:01.000Z"
+  },
+  {
     "id": "france-2026-e5f29834-37a6-4ac0-a128-58e6aacc5aee",
     "src": "https://jeremyjpangphotos.s3.us-east-2.amazonaws.com/gallery/france-2026/E5F29834-37A6-4AC0-A128-58E6AACC5AEE.jpg",
     "alt": "E5F29834 37A6 4AC0 A128 58E6AACC5AEE",
     "trip": "france-2026",
     "filename": "E5F29834-37A6-4AC0-A128-58E6AACC5AEE.jpg",
-    "uploadedAt": "2026-11-15T21:46:11.000Z"
+    "uploadedAt": "2026-11-20T03:32:00.000Z"
+  },
+  {
+    "id": "france-2026-dscf3054",
+    "src": "https://jeremyjpangphotos.s3.us-east-2.amazonaws.com/gallery/france-2026/DSCF3054.jpg",
+    "alt": "DSCF3054",
+    "trip": "france-2026",
+    "filename": "DSCF3054.jpg",
+    "uploadedAt": "2026-11-20T03:29:28.000Z"
+  },
+  {
+    "id": "france-2026-dscf3062",
+    "src": "https://jeremyjpangphotos.s3.us-east-2.amazonaws.com/gallery/france-2026/DSCF3062.jpg",
+    "alt": "DSCF3062",
+    "trip": "france-2026",
+    "filename": "DSCF3062.jpg",
+    "uploadedAt": "2026-11-20T03:29:28.000Z"
+  },
+  {
+    "id": "france-2026-dscf3069-2",
+    "src": "https://jeremyjpangphotos.s3.us-east-2.amazonaws.com/gallery/france-2026/DSCF3069-2.jpg",
+    "alt": "DSCF3069 2",
+    "trip": "france-2026",
+    "filename": "DSCF3069-2.jpg",
+    "uploadedAt": "2026-11-20T03:29:28.000Z"
+  },
+  {
+    "id": "france-2026-dscf3102-2",
+    "src": "https://jeremyjpangphotos.s3.us-east-2.amazonaws.com/gallery/france-2026/DSCF3102-2.jpg",
+    "alt": "DSCF3102 2",
+    "trip": "france-2026",
+    "filename": "DSCF3102-2.jpg",
+    "uploadedAt": "2026-11-20T03:29:28.000Z"
+  },
+  {
+    "id": "france-2026-c30726d6-841a-4545-8b20-801a7a2b3460",
+    "src": "https://jeremyjpangphotos.s3.us-east-2.amazonaws.com/gallery/france-2026/C30726D6-841A-4545-8B20-801A7A2B3460.jpg",
+    "alt": "C30726D6 841A 4545 8B20 801A7A2B3460",
+    "trip": "france-2026",
+    "filename": "C30726D6-841A-4545-8B20-801A7A2B3460.jpg",
+    "uploadedAt": "2026-11-20T03:29:27.000Z"
+  },
+  {
+    "id": "france-2026-dscf3075-2",
+    "src": "https://jeremyjpangphotos.s3.us-east-2.amazonaws.com/gallery/france-2026/DSCF3075-2.jpg",
+    "alt": "DSCF3075 2",
+    "trip": "france-2026",
+    "filename": "DSCF3075-2.jpg",
+    "uploadedAt": "2026-11-20T03:29:27.000Z"
+  },
+  {
+    "id": "france-2026-dscf3117",
+    "src": "https://jeremyjpangphotos.s3.us-east-2.amazonaws.com/gallery/france-2026/DSCF3117.jpg",
+    "alt": "DSCF3117",
+    "trip": "france-2026",
+    "filename": "DSCF3117.jpg",
+    "uploadedAt": "2026-11-20T03:29:27.000Z"
+  },
+  {
+    "id": "france-2026-dscf3622-2",
+    "src": "https://jeremyjpangphotos.s3.us-east-2.amazonaws.com/gallery/france-2026/DSCF3622-2.jpg",
+    "alt": "DSCF3622 2",
+    "trip": "france-2026",
+    "filename": "DSCF3622-2.jpg",
+    "uploadedAt": "2026-11-20T03:29:26.000Z"
+  },
+  {
+    "id": "france-2026-78f84959-114b-46c1-bfd8-87486e6cc7d0-1-201-a",
+    "src": "https://jeremyjpangphotos.s3.us-east-2.amazonaws.com/gallery/france-2026/78F84959-114B-46C1-BFD8-87486E6CC7D0_1_201_a.jpg",
+    "alt": "78F84959 114B 46C1 BFD8 87486E6CC7D0 1 201 a",
+    "trip": "france-2026",
+    "filename": "78F84959-114B-46C1-BFD8-87486E6CC7D0_1_201_a.jpg",
+    "uploadedAt": "2026-11-20T03:29:25.000Z"
+  },
+  {
+    "id": "france-2026-d073133d-ee22-4e78-ac7b-fe022181f36b-1-201-a-2",
+    "src": "https://jeremyjpangphotos.s3.us-east-2.amazonaws.com/gallery/france-2026/D073133D-EE22-4E78-AC7B-FE022181F36B_1_201_a-2.jpg",
+    "alt": "D073133D EE22 4E78 AC7B FE022181F36B 1 201 a 2",
+    "trip": "france-2026",
+    "filename": "D073133D-EE22-4E78-AC7B-FE022181F36B_1_201_a-2.jpg",
+    "uploadedAt": "2026-11-20T03:29:25.000Z"
   },
   {
     "id": "france-2026-6e1eef8e-978d-4146-b7b2-812cc7fe797a-1-201-a-2",
