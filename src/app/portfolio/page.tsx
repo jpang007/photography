@@ -1,6 +1,5 @@
 'use client';
 
-import { useState, useEffect } from 'react';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import GalleryGrid from '@/components/GalleryGrid';
 import TripFilter from '@/components/TripFilter';
@@ -11,13 +10,7 @@ export default function PortfolioPage() {
   const router = useRouter();
   const pathname = usePathname();
   const searchParams = useSearchParams();
-  const [activeTrip, setActiveTrip] = useState<string | null>(null);
-
-  // Set initial trip from URL
-  useEffect(() => {
-    const tripParam = searchParams.get('trip');
-    setActiveTrip(tripParam);
-  }, [searchParams]);
+  const activeTrip = searchParams.get('trip');
 
   // Filter photos by trip
   const filteredPhotos: Photo[] = activeTrip
@@ -28,7 +21,6 @@ export default function PortfolioPage() {
     : null;
 
   const handleSelectTrip = (slug: string | null) => {
-    setActiveTrip(slug);
     router.replace(slug ? `${pathname}?trip=${slug}` : pathname, { scroll: false });
   };
 

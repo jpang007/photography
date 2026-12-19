@@ -25,16 +25,16 @@ export default function GalleryGrid({ photos }: GalleryGridProps) {
           <button
             key={photo.id}
             type="button"
-            className="group mb-1.5 block w-full break-inside-avoid overflow-hidden bg-neutral-100 text-left md:mb-2 lg:mb-3"
+            className="group relative mb-1.5 block w-full break-inside-avoid overflow-hidden bg-neutral-100 text-left md:mb-2 lg:mb-3"
+            style={{ aspectRatio: `${photo.width || 1280} / ${photo.height || 900}` }}
             onClick={() => openLightbox(index)}
           >
             <Image
               src={photo.src}
               alt={photo.alt}
-              width={photo.width || 1280}
-              height={photo.height || 900}
-              className="h-auto w-full transition-transform duration-500 group-hover:scale-[1.02]"
-              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+              fill
+              className="object-contain transition-transform duration-500 group-hover:scale-[1.02]"
+              sizes="(max-width: 767px) 50vw, (max-width: 1376px) 33vw, 420px"
               priority={index < 6}
             />
           </button>

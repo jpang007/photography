@@ -1,5 +1,5 @@
 // AUTO-GENERATED - DO NOT EDIT MANUALLY
-// Generated on: 2026-12-19T16:00:52.786Z
+// Generated on: 2026-12-19T16:10:02.580Z
 // Run 'node scripts/generate-photos.js' to regenerate
 
 export const S3_BASE_URL = 'https://jeremyjpangphotos.s3.us-east-2.amazonaws.com';
@@ -179,7 +179,9 @@ export const photos = [
     "alt": "DSCF3989",
     "trip": "nyc-2026-2",
     "filename": "DSCF3989.jpg",
-    "uploadedAt": "2026-12-19T16:00:39.000Z"
+    "uploadedAt": "2026-12-19T16:00:39.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "nyc-2026-2-dscf3993",
@@ -187,7 +189,9 @@ export const photos = [
     "alt": "DSCF3993",
     "trip": "nyc-2026-2",
     "filename": "DSCF3993.jpg",
-    "uploadedAt": "2026-12-19T16:00:39.000Z"
+    "uploadedAt": "2026-12-19T16:00:39.000Z",
+    "width": 1143,
+    "height": 1600
   },
   {
     "id": "nyc-2026-2-dscf3878",
@@ -195,7 +199,9 @@ export const photos = [
     "alt": "DSCF3878",
     "trip": "nyc-2026-2",
     "filename": "DSCF3878.jpg",
-    "uploadedAt": "2026-12-19T16:00:38.000Z"
+    "uploadedAt": "2026-12-19T16:00:38.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "nyc-2026-2-dscf3909",
@@ -203,7 +209,9 @@ export const photos = [
     "alt": "DSCF3909",
     "trip": "nyc-2026-2",
     "filename": "DSCF3909.jpg",
-    "uploadedAt": "2026-12-19T16:00:38.000Z"
+    "uploadedAt": "2026-12-19T16:00:38.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "nyc-2026-2-dscf3937",
@@ -211,7 +219,9 @@ export const photos = [
     "alt": "DSCF3937",
     "trip": "nyc-2026-2",
     "filename": "DSCF3937.jpg",
-    "uploadedAt": "2026-12-19T16:00:38.000Z"
+    "uploadedAt": "2026-12-19T16:00:38.000Z",
+    "width": 1600,
+    "height": 1292
   },
   {
     "id": "nyc-2026-2-dscf3986",
@@ -219,7 +229,9 @@ export const photos = [
     "alt": "DSCF3986",
     "trip": "nyc-2026-2",
     "filename": "DSCF3986.jpg",
-    "uploadedAt": "2026-12-19T16:00:38.000Z"
+    "uploadedAt": "2026-12-19T16:00:38.000Z",
+    "width": 1600,
+    "height": 912
   },
   {
     "id": "nyc-2026-2-dscf3839",
@@ -227,7 +239,9 @@ export const photos = [
     "alt": "DSCF3839",
     "trip": "nyc-2026-2",
     "filename": "DSCF3839.jpg",
-    "uploadedAt": "2026-12-19T16:00:37.000Z"
+    "uploadedAt": "2026-12-19T16:00:37.000Z",
+    "width": 1090,
+    "height": 1600
   },
   {
     "id": "nyc-2026-2-dscf3843",
@@ -235,7 +249,9 @@ export const photos = [
     "alt": "DSCF3843",
     "trip": "nyc-2026-2",
     "filename": "DSCF3843.jpg",
-    "uploadedAt": "2026-12-19T16:00:37.000Z"
+    "uploadedAt": "2026-12-19T16:00:37.000Z",
+    "width": 1600,
+    "height": 871
   },
   {
     "id": "nyc-2026-2-dscf3845",
@@ -243,7 +259,9 @@ export const photos = [
     "alt": "DSCF3845",
     "trip": "nyc-2026-2",
     "filename": "DSCF3845.jpg",
-    "uploadedAt": "2026-12-19T16:00:37.000Z"
+    "uploadedAt": "2026-12-19T16:00:37.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "nyc-2026-2-dscf3850",
@@ -251,7 +269,9 @@ export const photos = [
     "alt": "DSCF3850",
     "trip": "nyc-2026-2",
     "filename": "DSCF3850.jpg",
-    "uploadedAt": "2026-12-19T16:00:37.000Z"
+    "uploadedAt": "2026-12-19T16:00:37.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "nyc-2026-2-dscf3877",
@@ -259,7 +279,9 @@ export const photos = [
     "alt": "DSCF3877",
     "trip": "nyc-2026-2",
     "filename": "DSCF3877.jpg",
-    "uploadedAt": "2026-12-19T16:00:37.000Z"
+    "uploadedAt": "2026-12-19T16:00:37.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "nyc-2026-2-dscf3798",
@@ -267,7 +289,9 @@ export const photos = [
     "alt": "DSCF3798",
     "trip": "nyc-2026-2",
     "filename": "DSCF3798.jpg",
-    "uploadedAt": "2026-12-19T16:00:36.000Z"
+    "uploadedAt": "2026-12-19T16:00:36.000Z",
+    "width": 1600,
+    "height": 1393
   },
   {
     "id": "nyc-2026-2-dscf3817",
@@ -275,7 +299,9 @@ export const photos = [
     "alt": "DSCF3817",
     "trip": "nyc-2026-2",
     "filename": "DSCF3817.jpg",
-    "uploadedAt": "2026-12-19T16:00:36.000Z"
+    "uploadedAt": "2026-12-19T16:00:36.000Z",
+    "width": 1600,
+    "height": 761
   },
   {
     "id": "nyc-2026-2-dscf3820",
@@ -283,7 +309,9 @@ export const photos = [
     "alt": "DSCF3820",
     "trip": "nyc-2026-2",
     "filename": "DSCF3820.jpg",
-    "uploadedAt": "2026-12-19T16:00:36.000Z"
+    "uploadedAt": "2026-12-19T16:00:36.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "nyc-2026-2-dscf3826",
@@ -291,7 +319,9 @@ export const photos = [
     "alt": "DSCF3826",
     "trip": "nyc-2026-2",
     "filename": "DSCF3826.jpg",
-    "uploadedAt": "2026-12-19T16:00:36.000Z"
+    "uploadedAt": "2026-12-19T16:00:36.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "nyc-2026-2-dscf3791",
@@ -299,7 +329,9 @@ export const photos = [
     "alt": "DSCF3791",
     "trip": "nyc-2026-2",
     "filename": "DSCF3791.jpg",
-    "uploadedAt": "2026-12-19T16:00:35.000Z"
+    "uploadedAt": "2026-12-19T16:00:35.000Z",
+    "width": 1600,
+    "height": 1446
   },
   {
     "id": "france-2026-db1aa521-4fcc-49e8-bf87-c41e5e609d05-1-201-a-2",
@@ -307,7 +339,9 @@ export const photos = [
     "alt": "DB1AA521 4FCC 49E8 BF87 C41E5E609D05 1 201 a 2",
     "trip": "france-2026",
     "filename": "DB1AA521-4FCC-49E8-BF87-C41E5E609D05_1_201_a-2.jpg",
-    "uploadedAt": "2026-11-20T03:32:01.000Z"
+    "uploadedAt": "2026-11-20T03:32:01.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "france-2026-e5f29834-37a6-4ac0-a128-58e6aacc5aee",
@@ -315,7 +349,9 @@ export const photos = [
     "alt": "E5F29834 37A6 4AC0 A128 58E6AACC5AEE",
     "trip": "france-2026",
     "filename": "E5F29834-37A6-4AC0-A128-58E6AACC5AEE.jpg",
-    "uploadedAt": "2026-11-20T03:32:00.000Z"
+    "uploadedAt": "2026-11-20T03:32:00.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "france-2026-dscf3054",
@@ -323,7 +359,9 @@ export const photos = [
     "alt": "DSCF3054",
     "trip": "france-2026",
     "filename": "DSCF3054.jpg",
-    "uploadedAt": "2026-11-20T03:29:28.000Z"
+    "uploadedAt": "2026-11-20T03:29:28.000Z",
+    "width": 1600,
+    "height": 1016
   },
   {
     "id": "france-2026-dscf3062",
@@ -331,7 +369,9 @@ export const photos = [
     "alt": "DSCF3062",
     "trip": "france-2026",
     "filename": "DSCF3062.jpg",
-    "uploadedAt": "2026-11-20T03:29:28.000Z"
+    "uploadedAt": "2026-11-20T03:29:28.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "france-2026-dscf3069-2",
@@ -339,7 +379,9 @@ export const photos = [
     "alt": "DSCF3069 2",
     "trip": "france-2026",
     "filename": "DSCF3069-2.jpg",
-    "uploadedAt": "2026-11-20T03:29:28.000Z"
+    "uploadedAt": "2026-11-20T03:29:28.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "france-2026-dscf3102-2",
@@ -347,7 +389,9 @@ export const photos = [
     "alt": "DSCF3102 2",
     "trip": "france-2026",
     "filename": "DSCF3102-2.jpg",
-    "uploadedAt": "2026-11-20T03:29:28.000Z"
+    "uploadedAt": "2026-11-20T03:29:28.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "france-2026-c30726d6-841a-4545-8b20-801a7a2b3460",
@@ -355,7 +399,9 @@ export const photos = [
     "alt": "C30726D6 841A 4545 8B20 801A7A2B3460",
     "trip": "france-2026",
     "filename": "C30726D6-841A-4545-8B20-801A7A2B3460.jpg",
-    "uploadedAt": "2026-11-20T03:29:27.000Z"
+    "uploadedAt": "2026-11-20T03:29:27.000Z",
+    "width": 1600,
+    "height": 1158
   },
   {
     "id": "france-2026-dscf3075-2",
@@ -363,7 +409,9 @@ export const photos = [
     "alt": "DSCF3075 2",
     "trip": "france-2026",
     "filename": "DSCF3075-2.jpg",
-    "uploadedAt": "2026-11-20T03:29:27.000Z"
+    "uploadedAt": "2026-11-20T03:29:27.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "france-2026-dscf3117",
@@ -371,7 +419,9 @@ export const photos = [
     "alt": "DSCF3117",
     "trip": "france-2026",
     "filename": "DSCF3117.jpg",
-    "uploadedAt": "2026-11-20T03:29:27.000Z"
+    "uploadedAt": "2026-11-20T03:29:27.000Z",
+    "width": 1600,
+    "height": 1183
   },
   {
     "id": "france-2026-dscf3622-2",
@@ -379,7 +429,9 @@ export const photos = [
     "alt": "DSCF3622 2",
     "trip": "france-2026",
     "filename": "DSCF3622-2.jpg",
-    "uploadedAt": "2026-11-20T03:29:26.000Z"
+    "uploadedAt": "2026-11-20T03:29:26.000Z",
+    "width": 1600,
+    "height": 1098
   },
   {
     "id": "france-2026-78f84959-114b-46c1-bfd8-87486e6cc7d0-1-201-a",
@@ -387,7 +439,9 @@ export const photos = [
     "alt": "78F84959 114B 46C1 BFD8 87486E6CC7D0 1 201 a",
     "trip": "france-2026",
     "filename": "78F84959-114B-46C1-BFD8-87486E6CC7D0_1_201_a.jpg",
-    "uploadedAt": "2026-11-20T03:29:25.000Z"
+    "uploadedAt": "2026-11-20T03:29:25.000Z",
+    "width": 1600,
+    "height": 1184
   },
   {
     "id": "france-2026-d073133d-ee22-4e78-ac7b-fe022181f36b-1-201-a-2",
@@ -395,7 +449,9 @@ export const photos = [
     "alt": "D073133D EE22 4E78 AC7B FE022181F36B 1 201 a 2",
     "trip": "france-2026",
     "filename": "D073133D-EE22-4E78-AC7B-FE022181F36B_1_201_a-2.jpg",
-    "uploadedAt": "2026-11-20T03:29:25.000Z"
+    "uploadedAt": "2026-11-20T03:29:25.000Z",
+    "width": 1600,
+    "height": 758
   },
   {
     "id": "france-2026-6e1eef8e-978d-4146-b7b2-812cc7fe797a-1-201-a-2",
@@ -403,7 +459,9 @@ export const photos = [
     "alt": "6E1EEF8E 978D 4146 B7B2 812CC7FE797A 1 201 a 2",
     "trip": "france-2026",
     "filename": "6E1EEF8E-978D-4146-B7B2-812CC7FE797A_1_201_a-2.jpg",
-    "uploadedAt": "2026-11-15T21:46:10.000Z"
+    "uploadedAt": "2026-11-15T21:46:10.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "france-2026-60bc2644-e880-497c-8821-e1bfcb1c345b-1-201-a",
@@ -411,7 +469,9 @@ export const photos = [
     "alt": "60BC2644 E880 497C 8821 E1BFCB1C345B 1 201 a",
     "trip": "france-2026",
     "filename": "60BC2644-E880-497C-8821-E1BFCB1C345B_1_201_a.jpg",
-    "uploadedAt": "2026-11-15T21:46:09.000Z"
+    "uploadedAt": "2026-11-15T21:46:09.000Z",
+    "width": 1600,
+    "height": 1066
   },
   {
     "id": "france-2026-69851d96-f96c-4908-a004-6d13d9fc728f-1-105-c",
@@ -419,7 +479,9 @@ export const photos = [
     "alt": "69851D96 F96C 4908 A004 6D13D9FC728F 1 105 c",
     "trip": "france-2026",
     "filename": "69851D96-F96C-4908-A004-6D13D9FC728F_1_105_c.jpg",
-    "uploadedAt": "2026-11-15T21:46:09.000Z"
+    "uploadedAt": "2026-11-15T21:46:09.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "france-2026-5965875d-2643-4c75-af19-18da96628ef8-1-105-c",
@@ -427,7 +489,9 @@ export const photos = [
     "alt": "5965875D 2643 4C75 AF19 18DA96628EF8 1 105 c",
     "trip": "france-2026",
     "filename": "5965875D-2643-4C75-AF19-18DA96628EF8_1_105_c.jpg",
-    "uploadedAt": "2026-11-15T21:46:09.000Z"
+    "uploadedAt": "2026-11-15T21:46:09.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "france-2026-c23dec98-371a-41be-9009-237ff99695be-1-201-a",
@@ -435,7 +499,9 @@ export const photos = [
     "alt": "C23DEC98 371A 41BE 9009 237FF99695BE 1 201 a",
     "trip": "france-2026",
     "filename": "C23DEC98-371A-41BE-9009-237FF99695BE_1_201_a.jpg",
-    "uploadedAt": "2026-11-15T21:46:09.000Z"
+    "uploadedAt": "2026-11-15T21:46:09.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "france-2026-f3326594-0ae2-439b-95de-62be9f86f95a",
@@ -443,7 +509,9 @@ export const photos = [
     "alt": "F3326594 0AE2 439B 95DE 62BE9F86F95A",
     "trip": "france-2026",
     "filename": "F3326594-0AE2-439B-95DE-62BE9F86F95A.jpg",
-    "uploadedAt": "2026-11-15T21:46:09.000Z"
+    "uploadedAt": "2026-11-15T21:46:09.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "france-2026-6a354320-330d-45f8-8ad3-2bd540dd44f4-2",
@@ -451,7 +519,9 @@ export const photos = [
     "alt": "6A354320 330D 45F8 8AD3 2BD540DD44F4 2",
     "trip": "france-2026",
     "filename": "6A354320-330D-45F8-8AD3-2BD540DD44F4-2.jpg",
-    "uploadedAt": "2026-11-15T21:46:08.000Z"
+    "uploadedAt": "2026-11-15T21:46:08.000Z",
+    "width": 1600,
+    "height": 987
   },
   {
     "id": "france-2026-9ae93026-50a1-4afd-81cd-8bb8f88bb588-1-201-a",
@@ -459,7 +529,9 @@ export const photos = [
     "alt": "9AE93026 50A1 4AFD 81CD 8BB8F88BB588 1 201 a",
     "trip": "france-2026",
     "filename": "9AE93026-50A1-4AFD-81CD-8BB8F88BB588_1_201_a.jpg",
-    "uploadedAt": "2026-11-15T21:46:08.000Z"
+    "uploadedAt": "2026-11-15T21:46:08.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "france-2026-23c31854-5904-46fe-a627-ed0744573b4d-1-105-c",
@@ -467,7 +539,9 @@ export const photos = [
     "alt": "23C31854 5904 46FE A627 ED0744573B4D 1 105 c",
     "trip": "france-2026",
     "filename": "23C31854-5904-46FE-A627-ED0744573B4D_1_105_c.jpg",
-    "uploadedAt": "2026-11-15T21:46:08.000Z"
+    "uploadedAt": "2026-11-15T21:46:08.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "france-2026-a931d5ec-31b5-4ac0-b2c1-b033829f6c59-1-105-c",
@@ -475,7 +549,9 @@ export const photos = [
     "alt": "A931D5EC 31B5 4AC0 B2C1 B033829F6C59 1 105 c",
     "trip": "france-2026",
     "filename": "A931D5EC-31B5-4AC0-B2C1-B033829F6C59_1_105_c.jpg",
-    "uploadedAt": "2026-11-15T21:46:08.000Z"
+    "uploadedAt": "2026-11-15T21:46:08.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "france-2026-2b244a84-c031-478a-a6f6-3abb389ae315-1-105-c",
@@ -483,7 +559,9 @@ export const photos = [
     "alt": "2B244A84 C031 478A A6F6 3ABB389AE315 1 105 c",
     "trip": "france-2026",
     "filename": "2B244A84-C031-478A-A6F6-3ABB389AE315_1_105_c.jpg",
-    "uploadedAt": "2026-11-15T21:46:07.000Z"
+    "uploadedAt": "2026-11-15T21:46:07.000Z",
+    "width": 1323,
+    "height": 1600
   },
   {
     "id": "france-2026-97f9e5b9-a70b-42e9-95d7-9ea7b11e6535-1-105-c",
@@ -491,7 +569,9 @@ export const photos = [
     "alt": "97F9E5B9 A70B 42E9 95D7 9EA7B11E6535 1 105 c",
     "trip": "france-2026",
     "filename": "97F9E5B9-A70B-42E9-95D7-9EA7B11E6535_1_105_c.jpg",
-    "uploadedAt": "2026-11-15T21:46:07.000Z"
+    "uploadedAt": "2026-11-15T21:46:07.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "france-2026-dscf2629-3",
@@ -499,7 +579,9 @@ export const photos = [
     "alt": "DSCF2629 3",
     "trip": "france-2026",
     "filename": "DSCF2629-3.jpg",
-    "uploadedAt": "2026-11-15T21:46:07.000Z"
+    "uploadedAt": "2026-11-15T21:46:07.000Z",
+    "width": 1600,
+    "height": 1235
   },
   {
     "id": "france-2026-dscf3001",
@@ -507,7 +589,9 @@ export const photos = [
     "alt": "DSCF3001",
     "trip": "france-2026",
     "filename": "DSCF3001.jpg",
-    "uploadedAt": "2026-11-15T21:46:06.000Z"
+    "uploadedAt": "2026-11-15T21:46:06.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "france-2026-676ac211-edbc-4f55-a060-a6a76c55c23c",
@@ -515,7 +599,9 @@ export const photos = [
     "alt": "676AC211 EDBC 4F55 A060 A6A76C55C23C",
     "trip": "france-2026",
     "filename": "676AC211-EDBC-4F55-A060-A6A76C55C23C.jpg",
-    "uploadedAt": "2026-10-24T20:33:09.000Z"
+    "uploadedAt": "2026-10-24T20:33:09.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "france-2026-ae253947-f8a3-4d07-91c1-8de23cdc8d98",
@@ -523,7 +609,9 @@ export const photos = [
     "alt": "AE253947 F8A3 4D07 91C1 8DE23CDC8D98",
     "trip": "france-2026",
     "filename": "AE253947-F8A3-4D07-91C1-8DE23CDC8D98.jpg",
-    "uploadedAt": "2026-10-24T20:33:09.000Z"
+    "uploadedAt": "2026-10-24T20:33:09.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "france-2026-b7ab4209-3499-445b-8042-0025409fc007-1-201-a",
@@ -531,7 +619,9 @@ export const photos = [
     "alt": "B7AB4209 3499 445B 8042 0025409FC007 1 201 a",
     "trip": "france-2026",
     "filename": "B7AB4209-3499-445B-8042-0025409FC007_1_201_a.jpg",
-    "uploadedAt": "2026-10-24T20:33:09.000Z"
+    "uploadedAt": "2026-10-24T20:33:09.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "france-2026-42e72c35-39ce-4ed8-8b89-71af5b004830-1-105-c",
@@ -539,7 +629,9 @@ export const photos = [
     "alt": "42E72C35 39CE 4ED8 8B89 71AF5B004830 1 105 c",
     "trip": "france-2026",
     "filename": "42E72C35-39CE-4ED8-8B89-71AF5B004830_1_105_c.jpg",
-    "uploadedAt": "2026-10-24T20:33:08.000Z"
+    "uploadedAt": "2026-10-24T20:33:08.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "france-2026-dscf2867",
@@ -547,7 +639,9 @@ export const photos = [
     "alt": "DSCF2867",
     "trip": "france-2026",
     "filename": "DSCF2867.jpeg",
-    "uploadedAt": "2026-10-24T20:33:08.000Z"
+    "uploadedAt": "2026-10-24T20:33:08.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "france-2026-dscf2880",
@@ -555,7 +649,9 @@ export const photos = [
     "alt": "DSCF2880",
     "trip": "france-2026",
     "filename": "DSCF2880.jpeg",
-    "uploadedAt": "2026-10-24T20:33:08.000Z"
+    "uploadedAt": "2026-10-24T20:33:08.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "france-2026-dscf2886",
@@ -563,7 +659,9 @@ export const photos = [
     "alt": "DSCF2886",
     "trip": "france-2026",
     "filename": "DSCF2886.jpeg",
-    "uploadedAt": "2026-10-24T20:33:08.000Z"
+    "uploadedAt": "2026-10-24T20:33:08.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "france-2026-dscf2892",
@@ -571,7 +669,9 @@ export const photos = [
     "alt": "DSCF2892",
     "trip": "france-2026",
     "filename": "DSCF2892.jpeg",
-    "uploadedAt": "2026-10-24T20:33:07.000Z"
+    "uploadedAt": "2026-10-24T20:33:07.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "france-2026-dscf2893",
@@ -579,7 +679,9 @@ export const photos = [
     "alt": "DSCF2893",
     "trip": "france-2026",
     "filename": "DSCF2893.jpeg",
-    "uploadedAt": "2026-10-24T20:33:07.000Z"
+    "uploadedAt": "2026-10-24T20:33:07.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "france-2026-dscf2900",
@@ -587,7 +689,9 @@ export const photos = [
     "alt": "DSCF2900",
     "trip": "france-2026",
     "filename": "DSCF2900.jpeg",
-    "uploadedAt": "2026-10-24T20:33:07.000Z"
+    "uploadedAt": "2026-10-24T20:33:07.000Z",
+    "width": 854,
+    "height": 1280
   },
   {
     "id": "france-2026-dscf2906",
@@ -595,7 +699,9 @@ export const photos = [
     "alt": "DSCF2906",
     "trip": "france-2026",
     "filename": "DSCF2906.jpeg",
-    "uploadedAt": "2026-10-24T20:33:06.000Z"
+    "uploadedAt": "2026-10-24T20:33:06.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "france-2026-dscf2305",
@@ -603,7 +709,9 @@ export const photos = [
     "alt": "DSCF2305",
     "trip": "france-2026",
     "filename": "DSCF2305.jpg",
-    "uploadedAt": "2026-10-18T21:04:45.000Z"
+    "uploadedAt": "2026-10-18T21:04:45.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "france-2026-cac9fc0d-af5c-4518-9b63-213ffd109603-3",
@@ -611,7 +719,9 @@ export const photos = [
     "alt": "CAC9FC0D AF5C 4518 9B63 213FFD109603 3",
     "trip": "france-2026",
     "filename": "CAC9FC0D-AF5C-4518-9B63-213FFD109603-3.jpg",
-    "uploadedAt": "2026-10-18T21:04:44.000Z"
+    "uploadedAt": "2026-10-18T21:04:44.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "france-2026-2e991cec-87a2-4eca-b0a1-1d4a6062a1cc-2",
@@ -619,7 +729,9 @@ export const photos = [
     "alt": "2E991CEC 87A2 4ECA B0A1 1D4A6062A1CC 2",
     "trip": "france-2026",
     "filename": "2E991CEC-87A2-4ECA-B0A1-1D4A6062A1CC-2.jpg",
-    "uploadedAt": "2026-10-18T21:04:43.000Z"
+    "uploadedAt": "2026-10-18T21:04:43.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "france-2026-dscf2297",
@@ -627,7 +739,9 @@ export const photos = [
     "alt": "DSCF2297",
     "trip": "france-2026",
     "filename": "DSCF2297.jpg",
-    "uploadedAt": "2026-10-18T21:04:43.000Z"
+    "uploadedAt": "2026-10-18T21:04:43.000Z",
+    "width": 1600,
+    "height": 1600
   },
   {
     "id": "france-2026-2e5db713-b615-4574-80d7-9edfc00f7467",
@@ -635,7 +749,9 @@ export const photos = [
     "alt": "2E5DB713 B615 4574 80D7 9EDFC00F7467",
     "trip": "france-2026",
     "filename": "2E5DB713-B615-4574-80D7-9EDFC00F7467.jpg",
-    "uploadedAt": "2026-10-18T21:04:42.000Z"
+    "uploadedAt": "2026-10-18T21:04:42.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "france-2026-dscf2296",
@@ -643,7 +759,9 @@ export const photos = [
     "alt": "DSCF2296",
     "trip": "france-2026",
     "filename": "DSCF2296.jpg",
-    "uploadedAt": "2026-10-18T21:04:42.000Z"
+    "uploadedAt": "2026-10-18T21:04:42.000Z",
+    "width": 1280,
+    "height": 1600
   },
   {
     "id": "france-2026-e55aba1f-9f88-4365-b272-dd8f210fb118",
@@ -651,7 +769,9 @@ export const photos = [
     "alt": "E55ABA1F 9F88 4365 B272 DD8F210FB118",
     "trip": "france-2026",
     "filename": "E55ABA1F-9F88-4365-B272-DD8F210FB118.jpg",
-    "uploadedAt": "2026-10-18T21:04:42.000Z"
+    "uploadedAt": "2026-10-18T21:04:42.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "france-2026-b18eaf7b-99ab-4812-8bd5-40c0099002aa-prompt",
@@ -659,7 +779,9 @@ export const photos = [
     "alt": "B18EAF7B 99AB 4812 8BD5 40C0099002AA Prompt",
     "trip": "france-2026",
     "filename": "B18EAF7B-99AB-4812-8BD5-40C0099002AA-Prompt.jpg",
-    "uploadedAt": "2026-10-18T21:04:41.000Z"
+    "uploadedAt": "2026-10-18T21:04:41.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "france-2026-d6a576ae-4eae-4cd2-b3e8-d2318bcac3d8-1-105-c",
@@ -667,7 +789,9 @@ export const photos = [
     "alt": "D6A576AE 4EAE 4CD2 B3E8 D2318BCAC3D8 1 105 c",
     "trip": "france-2026",
     "filename": "D6A576AE-4EAE-4CD2-B3E8-D2318BCAC3D8_1_105_c.jpg",
-    "uploadedAt": "2026-10-18T21:04:41.000Z"
+    "uploadedAt": "2026-10-18T21:04:41.000Z",
+    "width": 1280,
+    "height": 1600
   },
   {
     "id": "france-2026-dscf2236",
@@ -675,7 +799,9 @@ export const photos = [
     "alt": "DSCF2236",
     "trip": "france-2026",
     "filename": "DSCF2236.jpg",
-    "uploadedAt": "2026-10-18T21:04:41.000Z"
+    "uploadedAt": "2026-10-18T21:04:41.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "france-2026-dscf2221",
@@ -683,7 +809,9 @@ export const photos = [
     "alt": "DSCF2221",
     "trip": "france-2026",
     "filename": "DSCF2221.jpg",
-    "uploadedAt": "2026-10-18T21:04:40.000Z"
+    "uploadedAt": "2026-10-18T21:04:40.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "france-2026-dscf2271",
@@ -691,7 +819,9 @@ export const photos = [
     "alt": "DSCF2271",
     "trip": "france-2026",
     "filename": "DSCF2271.jpg",
-    "uploadedAt": "2026-10-18T21:04:40.000Z"
+    "uploadedAt": "2026-10-18T21:04:40.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "france-2026-258f9f45-1950-402c-a487-8b10f86b313c-2",
@@ -699,7 +829,9 @@ export const photos = [
     "alt": "258F9F45 1950 402C A487 8B10F86B313C 2",
     "trip": "france-2026",
     "filename": "258F9F45-1950-402C-A487-8B10F86B313C-2.jpg",
-    "uploadedAt": "2026-10-18T21:04:39.000Z"
+    "uploadedAt": "2026-10-18T21:04:39.000Z",
+    "width": 1600,
+    "height": 1280
   },
   {
     "id": "france-2026-adb02d9a-0d75-425a-8150-f5ba87f9e4b7",
@@ -707,7 +839,9 @@ export const photos = [
     "alt": "ADB02D9A 0D75 425A 8150 F5BA87F9E4B7",
     "trip": "france-2026",
     "filename": "ADB02D9A-0D75-425A-8150-F5BA87F9E4B7.jpg",
-    "uploadedAt": "2026-10-18T21:04:39.000Z"
+    "uploadedAt": "2026-10-18T21:04:39.000Z",
+    "width": 1280,
+    "height": 1600
   },
   {
     "id": "france-2026-dscf2217",
@@ -715,7 +849,9 @@ export const photos = [
     "alt": "DSCF2217",
     "trip": "france-2026",
     "filename": "DSCF2217.jpg",
-    "uploadedAt": "2026-10-18T21:04:39.000Z"
+    "uploadedAt": "2026-10-18T21:04:39.000Z",
+    "width": 1600,
+    "height": 1066
   },
   {
     "id": "france-2026-f42e2572-b4c7-468b-bd21-0cda25360cad",
@@ -723,7 +859,9 @@ export const photos = [
     "alt": "F42E2572 B4C7 468B BD21 0CDA25360CAD",
     "trip": "france-2026",
     "filename": "F42E2572-B4C7-468B-BD21-0CDA25360CAD.jpg",
-    "uploadedAt": "2026-10-18T21:04:39.000Z"
+    "uploadedAt": "2026-10-18T21:04:39.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "france-2026-4a6812ae-1c86-4fb1-b023-aa994c30dcc2",
@@ -731,7 +869,9 @@ export const photos = [
     "alt": "4A6812AE 1C86 4FB1 B023 AA994C30DCC2",
     "trip": "france-2026",
     "filename": "4A6812AE-1C86-4FB1-B023-AA994C30DCC2.jpg",
-    "uploadedAt": "2026-10-18T21:04:38.000Z"
+    "uploadedAt": "2026-10-18T21:04:38.000Z",
+    "width": 1600,
+    "height": 1280
   },
   {
     "id": "france-2026-6672c61b-c1ce-4eed-93c2-05c5e1268252-2",
@@ -739,7 +879,9 @@ export const photos = [
     "alt": "6672C61B C1CE 4EED 93C2 05C5E1268252 2",
     "trip": "france-2026",
     "filename": "6672C61B-C1CE-4EED-93C2-05C5E1268252-2.jpg",
-    "uploadedAt": "2026-10-18T21:04:38.000Z"
+    "uploadedAt": "2026-10-18T21:04:38.000Z",
+    "width": 1600,
+    "height": 1280
   },
   {
     "id": "france-2026-eb223d72-a31c-4e7f-a61e-40e3cde06d4f-2",
@@ -747,7 +889,9 @@ export const photos = [
     "alt": "EB223D72 A31C 4E7F A61E 40E3CDE06D4F 2",
     "trip": "france-2026",
     "filename": "EB223D72-A31C-4E7F-A61E-40E3CDE06D4F-2.jpg",
-    "uploadedAt": "2026-10-18T21:04:38.000Z"
+    "uploadedAt": "2026-10-18T21:04:38.000Z",
+    "width": 1280,
+    "height": 1600
   },
   {
     "id": "france-2026-6abf26f9-eadd-4327-98be-ae546b22903b",
@@ -755,7 +899,9 @@ export const photos = [
     "alt": "6ABF26F9 EADD 4327 98BE AE546B22903B",
     "trip": "france-2026",
     "filename": "6ABF26F9-EADD-4327-98BE-AE546B22903B.jpg",
-    "uploadedAt": "2026-10-18T21:04:37.000Z"
+    "uploadedAt": "2026-10-18T21:04:37.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "france-2026-6c57f252-2cc1-424f-946f-d1c41c75c15e",
@@ -763,7 +909,9 @@ export const photos = [
     "alt": "6C57F252 2CC1 424F 946F D1C41C75C15E",
     "trip": "france-2026",
     "filename": "6C57F252-2CC1-424F-946F-D1C41C75C15E.jpg",
-    "uploadedAt": "2026-10-18T21:04:37.000Z"
+    "uploadedAt": "2026-10-18T21:04:37.000Z",
+    "width": 1600,
+    "height": 857
   },
   {
     "id": "france-2026-c928868c-4628-49e4-bae8-34be8cc3c986-topaz-sharpen-auto-denoise",
@@ -771,7 +919,9 @@ export const photos = [
     "alt": "C928868C 4628 49E4 BAE8 34BE8CC3C986 Topaz Sharpen Auto Denoise",
     "trip": "france-2026",
     "filename": "C928868C-4628-49E4-BAE8-34BE8CC3C986-Topaz-Sharpen-Auto-Denoise.jpg",
-    "uploadedAt": "2026-10-18T21:04:37.000Z"
+    "uploadedAt": "2026-10-18T21:04:37.000Z",
+    "width": 1600,
+    "height": 1280
   },
   {
     "id": "france-2026-1bcdfd3b-720f-47f1-b182-c7f0a38e2c12",
@@ -779,7 +929,9 @@ export const photos = [
     "alt": "1BCDFD3B 720F 47F1 B182 C7F0A38E2C12",
     "trip": "france-2026",
     "filename": "1BCDFD3B-720F-47F1-B182-C7F0A38E2C12.jpg",
-    "uploadedAt": "2026-10-18T21:04:36.000Z"
+    "uploadedAt": "2026-10-18T21:04:36.000Z",
+    "width": 1600,
+    "height": 1280
   },
   {
     "id": "france-2026-3f1c2df7-3da5-4ae5-9141-6008444dada5",
@@ -787,7 +939,9 @@ export const photos = [
     "alt": "3F1C2DF7 3DA5 4AE5 9141 6008444DADA5",
     "trip": "france-2026",
     "filename": "3F1C2DF7-3DA5-4AE5-9141-6008444DADA5.jpg",
-    "uploadedAt": "2026-10-18T21:04:36.000Z"
+    "uploadedAt": "2026-10-18T21:04:36.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "france-2026-ab638bc6-f41c-4be2-aeb7-80ee2ae6f574",
@@ -795,7 +949,9 @@ export const photos = [
     "alt": "AB638BC6 F41C 4BE2 AEB7 80EE2AE6F574",
     "trip": "france-2026",
     "filename": "AB638BC6-F41C-4BE2-AEB7-80EE2AE6F574.jpg",
-    "uploadedAt": "2026-10-18T21:01:18.000Z"
+    "uploadedAt": "2026-10-18T21:01:18.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "france-2026-f0e48774-546f-4801-b4cf-3d41a0e025c5",
@@ -803,7 +959,9 @@ export const photos = [
     "alt": "F0E48774 546F 4801 B4CF 3D41A0E025C5",
     "trip": "france-2026",
     "filename": "F0E48774-546F-4801-B4CF-3D41A0E025C5.jpg",
-    "uploadedAt": "2026-10-18T21:01:18.000Z"
+    "uploadedAt": "2026-10-18T21:01:18.000Z",
+    "width": 1600,
+    "height": 900
   },
   {
     "id": "france-2026-43ca1ef0-bde6-4eb6-8cb4-eab8776554d2",
@@ -811,7 +969,9 @@ export const photos = [
     "alt": "43CA1EF0 BDE6 4EB6 8CB4 EAB8776554D2",
     "trip": "france-2026",
     "filename": "43CA1EF0-BDE6-4EB6-8CB4-EAB8776554D2.jpg",
-    "uploadedAt": "2026-10-18T21:01:17.000Z"
+    "uploadedAt": "2026-10-18T21:01:17.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "france-2026-f525e152-59bc-4c1b-8716-bdf100deee6a",
@@ -819,7 +979,9 @@ export const photos = [
     "alt": "F525E152 59BC 4C1B 8716 BDF100DEEE6A",
     "trip": "france-2026",
     "filename": "F525E152-59BC-4C1B-8716-BDF100DEEE6A.jpg",
-    "uploadedAt": "2026-10-18T21:01:17.000Z"
+    "uploadedAt": "2026-10-18T21:01:17.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "france-2026-32e2943d-77d0-4b98-ac12-a4d0f18174c6",
@@ -827,7 +989,9 @@ export const photos = [
     "alt": "32E2943D 77D0 4B98 AC12 A4D0F18174C6",
     "trip": "france-2026",
     "filename": "32E2943D-77D0-4B98-AC12-A4D0F18174C6.jpg",
-    "uploadedAt": "2026-10-18T21:01:16.000Z"
+    "uploadedAt": "2026-10-18T21:01:16.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "france-2026-511dd1bb-a861-47e4-a5e5-49d5d664e594",
@@ -835,7 +999,9 @@ export const photos = [
     "alt": "511DD1BB A861 47E4 A5E5 49D5D664E594",
     "trip": "france-2026",
     "filename": "511DD1BB-A861-47E4-A5E5-49D5D664E594.jpg",
-    "uploadedAt": "2026-10-18T21:01:16.000Z"
+    "uploadedAt": "2026-10-18T21:01:16.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "france-2026-6896fcfb-2ea8-49b0-8f65-7343bf64e192",
@@ -843,7 +1009,9 @@ export const photos = [
     "alt": "6896FCFB 2EA8 49B0 8F65 7343BF64E192",
     "trip": "france-2026",
     "filename": "6896FCFB-2EA8-49B0-8F65-7343BF64E192.jpg",
-    "uploadedAt": "2026-10-18T21:01:16.000Z"
+    "uploadedAt": "2026-10-18T21:01:16.000Z",
+    "width": 1067,
+    "height": 1600
   },
   {
     "id": "france-2026-0c9b7cc3-6ba8-4700-b612-a4fb325262a6-2",
@@ -851,7 +1019,9 @@ export const photos = [
     "alt": "0C9B7CC3 6BA8 4700 B612 A4FB325262A6 2",
     "trip": "france-2026",
     "filename": "0C9B7CC3-6BA8-4700-B612-A4FB325262A6-2.jpg",
-    "uploadedAt": "2026-10-18T21:01:15.000Z"
+    "uploadedAt": "2026-10-18T21:01:15.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "france-2026-41a8b4a0-b091-4a68-a25d-616a9897b3eb",
@@ -859,7 +1029,9 @@ export const photos = [
     "alt": "41A8B4A0 B091 4A68 A25D 616A9897B3EB",
     "trip": "france-2026",
     "filename": "41A8B4A0-B091-4A68-A25D-616A9897B3EB.jpg",
-    "uploadedAt": "2026-10-18T21:01:15.000Z"
+    "uploadedAt": "2026-10-18T21:01:15.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "france-2026-9de303ac-a925-4cd0-b4c7-d2d2fc74ac7f",
@@ -867,7 +1039,9 @@ export const photos = [
     "alt": "9DE303AC A925 4CD0 B4C7 D2D2FC74AC7F",
     "trip": "france-2026",
     "filename": "9DE303AC-A925-4CD0-B4C7-D2D2FC74AC7F.jpg",
-    "uploadedAt": "2026-10-18T21:01:14.000Z"
+    "uploadedAt": "2026-10-18T21:01:14.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "france-2026-97f9e5b9-a70b-42e9-95d7-9ea7b11e6535",
@@ -875,7 +1049,9 @@ export const photos = [
     "alt": "97F9E5B9 A70B 42E9 95D7 9EA7B11E6535",
     "trip": "france-2026",
     "filename": "97F9E5B9-A70B-42E9-95D7-9EA7B11E6535.jpg",
-    "uploadedAt": "2026-10-18T21:01:14.000Z"
+    "uploadedAt": "2026-10-18T21:01:14.000Z",
+    "width": 1600,
+    "height": 1067
   },
   {
     "id": "france-2026-b2baa4c9-3dd7-46aa-8880-df6e5eed3d0b",
@@ -883,7 +1059,9 @@ export const photos = [
     "alt": "B2BAA4C9 3DD7 46AA 8880 DF6E5EED3D0B",
     "trip": "france-2026",
     "filename": "B2BAA4C9-3DD7-46AA-8880-DF6E5EED3D0B.jpg",
-    "uploadedAt": "2026-10-18T21:01:14.000Z"
+    "uploadedAt": "2026-10-18T21:01:14.000Z",
+    "width": 1573,
+    "height": 1600
   },
   {
     "id": "china-2026-dscf1790",
@@ -891,7 +1069,9 @@ export const photos = [
     "alt": "DSCF1790",
     "trip": "china-2026",
     "filename": "DSCF1790.jpeg",
-    "uploadedAt": "2026-09-23T01:59:48.000Z"
+    "uploadedAt": "2026-09-23T01:59:48.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "china-2026-dscf1645",
@@ -899,7 +1079,9 @@ export const photos = [
     "alt": "DSCF1645",
     "trip": "china-2026",
     "filename": "DSCF1645.jpeg",
-    "uploadedAt": "2026-09-23T01:59:47.000Z"
+    "uploadedAt": "2026-09-23T01:59:47.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "china-2026-dscf1675",
@@ -907,7 +1089,9 @@ export const photos = [
     "alt": "DSCF1675",
     "trip": "china-2026",
     "filename": "DSCF1675.jpeg",
-    "uploadedAt": "2026-09-23T01:59:47.000Z"
+    "uploadedAt": "2026-09-23T01:59:47.000Z",
+    "width": 1042,
+    "height": 1280
   },
   {
     "id": "china-2026-dscf1723",
@@ -915,7 +1099,9 @@ export const photos = [
     "alt": "DSCF1723",
     "trip": "china-2026",
     "filename": "DSCF1723.jpeg",
-    "uploadedAt": "2026-09-23T01:59:47.000Z"
+    "uploadedAt": "2026-09-23T01:59:47.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "china-2026-dscf1729",
@@ -923,7 +1109,9 @@ export const photos = [
     "alt": "DSCF1729",
     "trip": "china-2026",
     "filename": "DSCF1729.jpeg",
-    "uploadedAt": "2026-09-23T01:59:47.000Z"
+    "uploadedAt": "2026-09-23T01:59:47.000Z",
+    "width": 1280,
+    "height": 908
   },
   {
     "id": "china-2026-dscf1748",
@@ -931,7 +1119,9 @@ export const photos = [
     "alt": "DSCF1748",
     "trip": "china-2026",
     "filename": "DSCF1748.jpeg",
-    "uploadedAt": "2026-09-23T01:59:47.000Z"
+    "uploadedAt": "2026-09-23T01:59:47.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "china-2026-dscf1591",
@@ -939,7 +1129,9 @@ export const photos = [
     "alt": "DSCF1591",
     "trip": "china-2026",
     "filename": "DSCF1591.jpeg",
-    "uploadedAt": "2026-09-23T01:59:46.000Z"
+    "uploadedAt": "2026-09-23T01:59:46.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "china-2026-dscf1596",
@@ -947,7 +1139,9 @@ export const photos = [
     "alt": "DSCF1596",
     "trip": "china-2026",
     "filename": "DSCF1596.jpeg",
-    "uploadedAt": "2026-09-23T01:59:46.000Z"
+    "uploadedAt": "2026-09-23T01:59:46.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "china-2026-dscf1614",
@@ -955,7 +1149,9 @@ export const photos = [
     "alt": "DSCF1614",
     "trip": "china-2026",
     "filename": "DSCF1614.jpeg",
-    "uploadedAt": "2026-09-23T01:59:46.000Z"
+    "uploadedAt": "2026-09-23T01:59:46.000Z",
+    "width": 1280,
+    "height": 984
   },
   {
     "id": "china-2026-dscf1556",
@@ -963,7 +1159,9 @@ export const photos = [
     "alt": "DSCF1556",
     "trip": "china-2026",
     "filename": "DSCF1556.jpeg",
-    "uploadedAt": "2026-09-23T01:59:45.000Z"
+    "uploadedAt": "2026-09-23T01:59:45.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "china-2026-dscf1566",
@@ -971,7 +1169,9 @@ export const photos = [
     "alt": "DSCF1566",
     "trip": "china-2026",
     "filename": "DSCF1566.jpeg",
-    "uploadedAt": "2026-09-23T01:59:45.000Z"
+    "uploadedAt": "2026-09-23T01:59:45.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "china-2026-dscf1582",
@@ -979,7 +1179,9 @@ export const photos = [
     "alt": "DSCF1582",
     "trip": "china-2026",
     "filename": "DSCF1582.jpeg",
-    "uploadedAt": "2026-09-23T01:59:45.000Z"
+    "uploadedAt": "2026-09-23T01:59:45.000Z",
+    "width": 1280,
+    "height": 922
   },
   {
     "id": "china-2026-dscf1484",
@@ -987,7 +1189,9 @@ export const photos = [
     "alt": "DSCF1484",
     "trip": "china-2026",
     "filename": "DSCF1484.jpeg",
-    "uploadedAt": "2026-09-23T01:59:44.000Z"
+    "uploadedAt": "2026-09-23T01:59:44.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "china-2026-dscf1515",
@@ -995,7 +1199,9 @@ export const photos = [
     "alt": "DSCF1515",
     "trip": "china-2026",
     "filename": "DSCF1515.jpeg",
-    "uploadedAt": "2026-09-23T01:59:44.000Z"
+    "uploadedAt": "2026-09-23T01:59:44.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "china-2026-dscf1524",
@@ -1003,7 +1209,9 @@ export const photos = [
     "alt": "DSCF1524",
     "trip": "china-2026",
     "filename": "DSCF1524.jpeg",
-    "uploadedAt": "2026-09-23T01:59:44.000Z"
+    "uploadedAt": "2026-09-23T01:59:44.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "china-2026-dscf1304",
@@ -1011,7 +1219,9 @@ export const photos = [
     "alt": "DSCF1304",
     "trip": "china-2026",
     "filename": "DSCF1304.jpeg",
-    "uploadedAt": "2026-09-23T01:59:43.000Z"
+    "uploadedAt": "2026-09-23T01:59:43.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "paris-2026-dscf1124",
@@ -1019,7 +1229,9 @@ export const photos = [
     "alt": "DSCF1124",
     "trip": "paris-2026",
     "filename": "DSCF1124.jpeg",
-    "uploadedAt": "2026-09-15T04:52:38.000Z"
+    "uploadedAt": "2026-09-15T04:52:38.000Z",
+    "width": 1183,
+    "height": 1280
   },
   {
     "id": "paris-2026-dscf1170",
@@ -1027,7 +1239,9 @@ export const photos = [
     "alt": "DSCF1170",
     "trip": "paris-2026",
     "filename": "DSCF1170.jpeg",
-    "uploadedAt": "2026-09-15T04:52:38.000Z"
+    "uploadedAt": "2026-09-15T04:52:38.000Z",
+    "width": 1280,
+    "height": 969
   },
   {
     "id": "paris-2026-dscf1069",
@@ -1035,7 +1249,9 @@ export const photos = [
     "alt": "DSCF1069",
     "trip": "paris-2026",
     "filename": "DSCF1069.jpeg",
-    "uploadedAt": "2026-09-15T04:52:37.000Z"
+    "uploadedAt": "2026-09-15T04:52:37.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "paris-2026-dscf1122",
@@ -1043,7 +1259,9 @@ export const photos = [
     "alt": "DSCF1122",
     "trip": "paris-2026",
     "filename": "DSCF1122.jpeg",
-    "uploadedAt": "2026-09-15T04:52:37.000Z"
+    "uploadedAt": "2026-09-15T04:52:37.000Z",
+    "width": 1280,
+    "height": 816
   },
   {
     "id": "paris-2026-dscf1055",
@@ -1051,7 +1269,9 @@ export const photos = [
     "alt": "DSCF1055",
     "trip": "paris-2026",
     "filename": "DSCF1055.jpeg",
-    "uploadedAt": "2026-09-14T22:50:01.000Z"
+    "uploadedAt": "2026-09-14T22:50:01.000Z",
+    "width": 1280,
+    "height": 1057
   },
   {
     "id": "paris-2026-dscf0993",
@@ -1059,7 +1279,9 @@ export const photos = [
     "alt": "DSCF0993",
     "trip": "paris-2026",
     "filename": "DSCF0993.jpeg",
-    "uploadedAt": "2026-09-14T22:50:00.000Z"
+    "uploadedAt": "2026-09-14T22:50:00.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "paris-2026-dscf0996",
@@ -1067,7 +1289,9 @@ export const photos = [
     "alt": "DSCF0996",
     "trip": "paris-2026",
     "filename": "DSCF0996.jpeg",
-    "uploadedAt": "2026-09-14T22:50:00.000Z"
+    "uploadedAt": "2026-09-14T22:50:00.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "paris-2026-dscf0997",
@@ -1075,7 +1299,9 @@ export const photos = [
     "alt": "DSCF0997",
     "trip": "paris-2026",
     "filename": "DSCF0997.jpeg",
-    "uploadedAt": "2026-09-14T22:50:00.000Z"
+    "uploadedAt": "2026-09-14T22:50:00.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "paris-2026-dscf1050",
@@ -1083,7 +1309,9 @@ export const photos = [
     "alt": "DSCF1050",
     "trip": "paris-2026",
     "filename": "DSCF1050.jpeg",
-    "uploadedAt": "2026-09-14T22:50:00.000Z"
+    "uploadedAt": "2026-09-14T22:50:00.000Z",
+    "width": 1280,
+    "height": 859
   },
   {
     "id": "paris-2026-dscf0981",
@@ -1091,7 +1319,9 @@ export const photos = [
     "alt": "DSCF0981",
     "trip": "paris-2026",
     "filename": "DSCF0981.jpeg",
-    "uploadedAt": "2026-09-14T22:49:59.000Z"
+    "uploadedAt": "2026-09-14T22:49:59.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "paris-2026-dscf0984",
@@ -1099,7 +1329,9 @@ export const photos = [
     "alt": "DSCF0984",
     "trip": "paris-2026",
     "filename": "DSCF0984.jpeg",
-    "uploadedAt": "2026-09-14T22:49:59.000Z"
+    "uploadedAt": "2026-09-14T22:49:59.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "paris-2026-dscf0986",
@@ -1107,7 +1339,9 @@ export const photos = [
     "alt": "DSCF0986",
     "trip": "paris-2026",
     "filename": "DSCF0986.jpeg",
-    "uploadedAt": "2026-09-14T22:49:59.000Z"
+    "uploadedAt": "2026-09-14T22:49:59.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "seattle-2026-dscf0867",
@@ -1115,7 +1349,9 @@ export const photos = [
     "alt": "DSCF0867",
     "trip": "seattle-2026",
     "filename": "DSCF0867.jpeg",
-    "uploadedAt": "2026-08-05T03:46:01.000Z"
+    "uploadedAt": "2026-08-05T03:46:01.000Z",
+    "width": 1280,
+    "height": 779
   },
   {
     "id": "seattle-2026-dscf0918",
@@ -1123,7 +1359,9 @@ export const photos = [
     "alt": "DSCF0918",
     "trip": "seattle-2026",
     "filename": "DSCF0918.jpeg",
-    "uploadedAt": "2026-08-05T03:46:01.000Z"
+    "uploadedAt": "2026-08-05T03:46:01.000Z",
+    "width": 1280,
+    "height": 1024
   },
   {
     "id": "seattle-2026-dscf0932",
@@ -1131,7 +1369,9 @@ export const photos = [
     "alt": "DSCF0932",
     "trip": "seattle-2026",
     "filename": "DSCF0932.jpeg",
-    "uploadedAt": "2026-08-05T03:46:01.000Z"
+    "uploadedAt": "2026-08-05T03:46:01.000Z",
+    "width": 1280,
+    "height": 871
   },
   {
     "id": "world-cup-2026-dscf0582",
@@ -1139,7 +1379,9 @@ export const photos = [
     "alt": "DSCF0582",
     "trip": "world-cup-2026",
     "filename": "DSCF0582.jpeg",
-    "uploadedAt": "2026-07-13T03:12:10.000Z"
+    "uploadedAt": "2026-07-13T03:12:10.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "world-cup-2026-dscf0585",
@@ -1147,7 +1389,9 @@ export const photos = [
     "alt": "DSCF0585",
     "trip": "world-cup-2026",
     "filename": "DSCF0585.jpeg",
-    "uploadedAt": "2026-07-13T03:12:10.000Z"
+    "uploadedAt": "2026-07-13T03:12:10.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "world-cup-2026-dscf0588",
@@ -1155,7 +1399,9 @@ export const photos = [
     "alt": "DSCF0588",
     "trip": "world-cup-2026",
     "filename": "DSCF0588.jpeg",
-    "uploadedAt": "2026-07-13T03:12:10.000Z"
+    "uploadedAt": "2026-07-13T03:12:10.000Z",
+    "width": 1280,
+    "height": 933
   },
   {
     "id": "world-cup-2026-dscf0594",
@@ -1163,7 +1409,9 @@ export const photos = [
     "alt": "DSCF0594",
     "trip": "world-cup-2026",
     "filename": "DSCF0594.jpeg",
-    "uploadedAt": "2026-07-13T03:12:09.000Z"
+    "uploadedAt": "2026-07-13T03:12:09.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "world-cup-2026-dscf0612",
@@ -1171,7 +1419,9 @@ export const photos = [
     "alt": "DSCF0612",
     "trip": "world-cup-2026",
     "filename": "DSCF0612.jpeg",
-    "uploadedAt": "2026-07-13T03:12:09.000Z"
+    "uploadedAt": "2026-07-13T03:12:09.000Z",
+    "width": 1280,
+    "height": 1083
   },
   {
     "id": "boston-2026-f86d9479-5a90-4083-a423-611c720660cc",
@@ -1179,7 +1429,9 @@ export const photos = [
     "alt": "F86D9479 5A90 4083 A423 611C720660CC",
     "trip": "boston-2026",
     "filename": "F86D9479-5A90-4083-A423-611C720660CC.jpeg",
-    "uploadedAt": "2026-07-12T16:28:41.000Z"
+    "uploadedAt": "2026-07-12T16:28:41.000Z",
+    "width": 1025,
+    "height": 1280
   },
   {
     "id": "world-cup-2026-dscf0251",
@@ -1187,7 +1439,9 @@ export const photos = [
     "alt": "DSCF0251",
     "trip": "world-cup-2026",
     "filename": "DSCF0251.jpeg",
-    "uploadedAt": "2026-07-05T14:47:29.000Z"
+    "uploadedAt": "2026-07-05T14:47:29.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "world-cup-2026-dscf0254",
@@ -1195,7 +1449,9 @@ export const photos = [
     "alt": "DSCF0254",
     "trip": "world-cup-2026",
     "filename": "DSCF0254.jpeg",
-    "uploadedAt": "2026-07-05T14:47:29.000Z"
+    "uploadedAt": "2026-07-05T14:47:29.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "world-cup-2026-dscf0289",
@@ -1203,7 +1459,9 @@ export const photos = [
     "alt": "DSCF0289",
     "trip": "world-cup-2026",
     "filename": "DSCF0289.jpeg",
-    "uploadedAt": "2026-07-05T14:47:29.000Z"
+    "uploadedAt": "2026-07-05T14:47:29.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "world-cup-2026-dscf0310",
@@ -1211,7 +1469,9 @@ export const photos = [
     "alt": "DSCF0310",
     "trip": "world-cup-2026",
     "filename": "DSCF0310.jpeg",
-    "uploadedAt": "2026-07-05T14:47:29.000Z"
+    "uploadedAt": "2026-07-05T14:47:29.000Z",
+    "width": 1280,
+    "height": 961
   },
   {
     "id": "world-cup-2026-dscf0204",
@@ -1219,7 +1479,9 @@ export const photos = [
     "alt": "DSCF0204",
     "trip": "world-cup-2026",
     "filename": "DSCF0204.jpeg",
-    "uploadedAt": "2026-07-05T14:47:28.000Z"
+    "uploadedAt": "2026-07-05T14:47:28.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "world-cup-2026-dscf0219",
@@ -1227,7 +1489,9 @@ export const photos = [
     "alt": "DSCF0219",
     "trip": "world-cup-2026",
     "filename": "DSCF0219.jpeg",
-    "uploadedAt": "2026-07-05T14:47:28.000Z"
+    "uploadedAt": "2026-07-05T14:47:28.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "world-cup-2026-dscf0222",
@@ -1235,7 +1499,9 @@ export const photos = [
     "alt": "DSCF0222",
     "trip": "world-cup-2026",
     "filename": "DSCF0222.jpeg",
-    "uploadedAt": "2026-07-05T14:47:28.000Z"
+    "uploadedAt": "2026-07-05T14:47:28.000Z",
+    "width": 1280,
+    "height": 683
   },
   {
     "id": "world-cup-2026-dscf0154",
@@ -1243,7 +1509,9 @@ export const photos = [
     "alt": "DSCF0154",
     "trip": "world-cup-2026",
     "filename": "DSCF0154.jpeg",
-    "uploadedAt": "2026-07-05T14:47:27.000Z"
+    "uploadedAt": "2026-07-05T14:47:27.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "seattle-2026-dscf0462",
@@ -1251,7 +1519,9 @@ export const photos = [
     "alt": "DSCF0462",
     "trip": "seattle-2026",
     "filename": "DSCF0462.jpeg",
-    "uploadedAt": "2026-07-05T14:44:35.000Z"
+    "uploadedAt": "2026-07-05T14:44:35.000Z",
+    "width": 1280,
+    "height": 807
   },
   {
     "id": "seattle-2026-dscf0504",
@@ -1259,7 +1529,9 @@ export const photos = [
     "alt": "DSCF0504",
     "trip": "seattle-2026",
     "filename": "DSCF0504.jpeg",
-    "uploadedAt": "2026-07-05T14:44:35.000Z"
+    "uploadedAt": "2026-07-05T14:44:35.000Z",
+    "width": 1280,
+    "height": 834
   },
   {
     "id": "seattle-2026-dscf0112",
@@ -1267,7 +1539,9 @@ export const photos = [
     "alt": "DSCF0112",
     "trip": "seattle-2026",
     "filename": "DSCF0112.jpeg",
-    "uploadedAt": "2026-07-05T14:44:34.000Z"
+    "uploadedAt": "2026-07-05T14:44:34.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "seattle-2026-dscf0371",
@@ -1275,7 +1549,9 @@ export const photos = [
     "alt": "DSCF0371",
     "trip": "seattle-2026",
     "filename": "DSCF0371.jpeg",
-    "uploadedAt": "2026-07-05T14:44:34.000Z"
+    "uploadedAt": "2026-07-05T14:44:34.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "seattle-2026-dscf0403",
@@ -1283,7 +1559,9 @@ export const photos = [
     "alt": "DSCF0403",
     "trip": "seattle-2026",
     "filename": "DSCF0403.jpeg",
-    "uploadedAt": "2026-07-05T14:44:34.000Z"
+    "uploadedAt": "2026-07-05T14:44:34.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "seattle-2026-dscf0417",
@@ -1291,7 +1569,9 @@ export const photos = [
     "alt": "DSCF0417",
     "trip": "seattle-2026",
     "filename": "DSCF0417.jpeg",
-    "uploadedAt": "2026-07-05T14:44:34.000Z"
+    "uploadedAt": "2026-07-05T14:44:34.000Z",
+    "width": 1280,
+    "height": 787
   },
   {
     "id": "seattle-2026-dscf0439",
@@ -1299,7 +1579,9 @@ export const photos = [
     "alt": "DSCF0439",
     "trip": "seattle-2026",
     "filename": "DSCF0439.jpeg",
-    "uploadedAt": "2026-07-05T14:44:34.000Z"
+    "uploadedAt": "2026-07-05T14:44:34.000Z",
+    "width": 1280,
+    "height": 997
   },
   {
     "id": "seattle-2026-dscf0060",
@@ -1307,7 +1589,9 @@ export const photos = [
     "alt": "DSCF0060",
     "trip": "seattle-2026",
     "filename": "DSCF0060.jpeg",
-    "uploadedAt": "2026-07-05T14:44:33.000Z"
+    "uploadedAt": "2026-07-05T14:44:33.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "seattle-2026-dscf0070",
@@ -1315,7 +1599,9 @@ export const photos = [
     "alt": "DSCF0070",
     "trip": "seattle-2026",
     "filename": "DSCF0070.jpeg",
-    "uploadedAt": "2026-07-05T14:44:33.000Z"
+    "uploadedAt": "2026-07-05T14:44:33.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "seattle-2026-dscf0080",
@@ -1323,7 +1609,9 @@ export const photos = [
     "alt": "DSCF0080",
     "trip": "seattle-2026",
     "filename": "DSCF0080.jpeg",
-    "uploadedAt": "2026-07-05T14:44:33.000Z"
+    "uploadedAt": "2026-07-05T14:44:33.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "seattle-2026-dscf0108",
@@ -1331,7 +1619,9 @@ export const photos = [
     "alt": "DSCF0108",
     "trip": "seattle-2026",
     "filename": "DSCF0108.jpeg",
-    "uploadedAt": "2026-07-05T14:44:33.000Z"
+    "uploadedAt": "2026-07-05T14:44:33.000Z",
+    "width": 1280,
+    "height": 775
   },
   {
     "id": "seattle-2026-dscf0025",
@@ -1339,7 +1629,9 @@ export const photos = [
     "alt": "DSCF0025",
     "trip": "seattle-2026",
     "filename": "DSCF0025.jpeg",
-    "uploadedAt": "2026-07-05T14:44:32.000Z"
+    "uploadedAt": "2026-07-05T14:44:32.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "seattle-2026-dscf0056",
@@ -1347,7 +1639,9 @@ export const photos = [
     "alt": "DSCF0056",
     "trip": "seattle-2026",
     "filename": "DSCF0056.jpeg",
-    "uploadedAt": "2026-07-05T14:44:32.000Z"
+    "uploadedAt": "2026-07-05T14:44:32.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "random-dscf3855",
@@ -1355,7 +1649,9 @@ export const photos = [
     "alt": "DSCF3855",
     "trip": "random",
     "filename": "DSCF3855.jpeg",
-    "uploadedAt": "2026-05-31T23:52:14.000Z"
+    "uploadedAt": "2026-05-31T23:52:14.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "random-dscf3868",
@@ -1363,7 +1659,9 @@ export const photos = [
     "alt": "DSCF3868",
     "trip": "random",
     "filename": "DSCF3868.jpeg",
-    "uploadedAt": "2026-05-31T23:52:14.000Z"
+    "uploadedAt": "2026-05-31T23:52:14.000Z",
+    "width": 1280,
+    "height": 844
   },
   {
     "id": "random-dscf3872",
@@ -1371,7 +1669,9 @@ export const photos = [
     "alt": "DSCF3872",
     "trip": "random",
     "filename": "DSCF3872.jpeg",
-    "uploadedAt": "2026-05-31T23:52:14.000Z"
+    "uploadedAt": "2026-05-31T23:52:14.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "random-dscf3949-edited4",
@@ -1379,7 +1679,9 @@ export const photos = [
     "alt": "DSCF3949 Edited4",
     "trip": "random",
     "filename": "DSCF3949 Edited4.jpeg",
-    "uploadedAt": "2026-05-31T23:52:14.000Z"
+    "uploadedAt": "2026-05-31T23:52:14.000Z",
+    "width": 1280,
+    "height": 1024
   },
   {
     "id": "random-dscf3876",
@@ -1387,7 +1689,9 @@ export const photos = [
     "alt": "DSCF3876",
     "trip": "random",
     "filename": "DSCF3876.jpeg",
-    "uploadedAt": "2026-05-31T23:52:13.000Z"
+    "uploadedAt": "2026-05-31T23:52:13.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "random-dscf3887",
@@ -1395,7 +1699,9 @@ export const photos = [
     "alt": "DSCF3887",
     "trip": "random",
     "filename": "DSCF3887.jpeg",
-    "uploadedAt": "2026-05-31T23:52:13.000Z"
+    "uploadedAt": "2026-05-31T23:52:13.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "random-dscf3937",
@@ -1403,7 +1709,9 @@ export const photos = [
     "alt": "DSCF3937",
     "trip": "random",
     "filename": "DSCF3937.jpeg",
-    "uploadedAt": "2026-05-31T23:52:13.000Z"
+    "uploadedAt": "2026-05-31T23:52:13.000Z",
+    "width": 1280,
+    "height": 879
   },
   {
     "id": "random-dscf3947",
@@ -1411,7 +1719,9 @@ export const photos = [
     "alt": "DSCF3947",
     "trip": "random",
     "filename": "DSCF3947.jpeg",
-    "uploadedAt": "2026-05-31T23:52:13.000Z"
+    "uploadedAt": "2026-05-31T23:52:13.000Z",
+    "width": 1280,
+    "height": 939
   },
   {
     "id": "barcelona-2025-dscf0714",
@@ -1419,7 +1729,9 @@ export const photos = [
     "alt": "DSCF0714",
     "trip": "barcelona-2025",
     "filename": "DSCF0714.jpeg",
-    "uploadedAt": "2026-05-31T22:31:19.000Z"
+    "uploadedAt": "2026-05-31T22:31:19.000Z",
+    "width": 1280,
+    "height": 853
   },
   {
     "id": "barcelona-2025-dscf0975",
@@ -1427,7 +1739,9 @@ export const photos = [
     "alt": "DSCF0975",
     "trip": "barcelona-2025",
     "filename": "DSCF0975.jpeg",
-    "uploadedAt": "2026-05-31T22:31:19.000Z"
+    "uploadedAt": "2026-05-31T22:31:19.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "barcelona-2025-dscf1120",
@@ -1435,7 +1749,9 @@ export const photos = [
     "alt": "DSCF1120",
     "trip": "barcelona-2025",
     "filename": "DSCF1120.jpeg",
-    "uploadedAt": "2026-05-31T22:31:19.000Z"
+    "uploadedAt": "2026-05-31T22:31:19.000Z",
+    "width": 1280,
+    "height": 686
   },
   {
     "id": "barcelona-2025-dscf0668",
@@ -1443,7 +1759,9 @@ export const photos = [
     "alt": "DSCF0668",
     "trip": "barcelona-2025",
     "filename": "DSCF0668.jpeg",
-    "uploadedAt": "2026-05-31T22:31:18.000Z"
+    "uploadedAt": "2026-05-31T22:31:18.000Z",
+    "width": 1280,
+    "height": 552
   },
   {
     "id": "barcelona-2025-dscf0672",
@@ -1451,7 +1769,9 @@ export const photos = [
     "alt": "DSCF0672",
     "trip": "barcelona-2025",
     "filename": "DSCF0672.jpeg",
-    "uploadedAt": "2026-05-31T22:31:18.000Z"
+    "uploadedAt": "2026-05-31T22:31:18.000Z",
+    "width": 1280,
+    "height": 678
   },
   {
     "id": "barcelona-2025-dscf0706",
@@ -1459,7 +1779,9 @@ export const photos = [
     "alt": "DSCF0706",
     "trip": "barcelona-2025",
     "filename": "DSCF0706.jpeg",
-    "uploadedAt": "2026-05-31T22:31:18.000Z"
+    "uploadedAt": "2026-05-31T22:31:18.000Z",
+    "width": 1280,
+    "height": 992
   },
   {
     "id": "barcelona-2025-dscf0325",
@@ -1467,7 +1789,9 @@ export const photos = [
     "alt": "DSCF0325",
     "trip": "barcelona-2025",
     "filename": "DSCF0325.jpeg",
-    "uploadedAt": "2026-05-31T22:31:17.000Z"
+    "uploadedAt": "2026-05-31T22:31:17.000Z",
+    "width": 795,
+    "height": 1280
   },
   {
     "id": "barcelona-2025-dscf0618",
@@ -1475,7 +1799,9 @@ export const photos = [
     "alt": "DSCF0618",
     "trip": "barcelona-2025",
     "filename": "DSCF0618.jpeg",
-    "uploadedAt": "2026-05-31T22:31:17.000Z"
+    "uploadedAt": "2026-05-31T22:31:17.000Z",
+    "width": 1280,
+    "height": 916
   },
   {
     "id": "random-dscf3315-1-edited",
@@ -1483,7 +1809,9 @@ export const photos = [
     "alt": "DSCF3315 1 Edited",
     "trip": "random",
     "filename": "DSCF3315 1 Edited.jpeg",
-    "uploadedAt": "2026-05-29T23:43:25.000Z"
+    "uploadedAt": "2026-05-29T23:43:25.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "random-dscf3321-2-edited",
@@ -1491,7 +1819,9 @@ export const photos = [
     "alt": "DSCF3321 2 Edited",
     "trip": "random",
     "filename": "DSCF3321 2 Edited.jpeg",
-    "uploadedAt": "2026-05-29T23:43:25.000Z"
+    "uploadedAt": "2026-05-29T23:43:25.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "random-dscf3348-3-edited",
@@ -1499,7 +1829,9 @@ export const photos = [
     "alt": "DSCF3348 3 Edited",
     "trip": "random",
     "filename": "DSCF3348 3 Edited.jpeg",
-    "uploadedAt": "2026-05-29T23:43:24.000Z"
+    "uploadedAt": "2026-05-29T23:43:24.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "cdmx-2026-dscf3668",
@@ -1507,7 +1839,9 @@ export const photos = [
     "alt": "DSCF3668",
     "trip": "cdmx-2026",
     "filename": "DSCF3668.jpeg",
-    "uploadedAt": "2026-05-26T04:24:44.000Z"
+    "uploadedAt": "2026-05-26T04:24:44.000Z",
+    "width": 1280,
+    "height": 1212
   },
   {
     "id": "cdmx-2026-dscf3670",
@@ -1515,7 +1849,9 @@ export const photos = [
     "alt": "DSCF3670",
     "trip": "cdmx-2026",
     "filename": "DSCF3670.jpeg",
-    "uploadedAt": "2026-05-26T04:24:44.000Z"
+    "uploadedAt": "2026-05-26T04:24:44.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "cdmx-2026-dscf3746",
@@ -1523,7 +1859,9 @@ export const photos = [
     "alt": "DSCF3746",
     "trip": "cdmx-2026",
     "filename": "DSCF3746.jpeg",
-    "uploadedAt": "2026-05-26T04:24:44.000Z"
+    "uploadedAt": "2026-05-26T04:24:44.000Z",
+    "width": 1280,
+    "height": 1184
   },
   {
     "id": "cdmx-2026-dscf3749",
@@ -1531,7 +1869,9 @@ export const photos = [
     "alt": "DSCF3749",
     "trip": "cdmx-2026",
     "filename": "DSCF3749.jpeg",
-    "uploadedAt": "2026-05-26T04:24:44.000Z"
+    "uploadedAt": "2026-05-26T04:24:44.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "cdmx-2026-dscf3607",
@@ -1539,7 +1879,9 @@ export const photos = [
     "alt": "DSCF3607",
     "trip": "cdmx-2026",
     "filename": "DSCF3607.jpeg",
-    "uploadedAt": "2026-05-26T04:24:43.000Z"
+    "uploadedAt": "2026-05-26T04:24:43.000Z",
+    "width": 1280,
+    "height": 907
   },
   {
     "id": "cdmx-2026-dscf3611",
@@ -1547,7 +1889,9 @@ export const photos = [
     "alt": "DSCF3611",
     "trip": "cdmx-2026",
     "filename": "DSCF3611.jpeg",
-    "uploadedAt": "2026-05-26T04:24:43.000Z"
+    "uploadedAt": "2026-05-26T04:24:43.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "cdmx-2026-dscf3612",
@@ -1555,7 +1899,9 @@ export const photos = [
     "alt": "DSCF3612",
     "trip": "cdmx-2026",
     "filename": "DSCF3612.jpeg",
-    "uploadedAt": "2026-05-26T04:24:43.000Z"
+    "uploadedAt": "2026-05-26T04:24:43.000Z",
+    "width": 1280,
+    "height": 752
   },
   {
     "id": "cdmx-2026-dscf3617",
@@ -1563,7 +1909,9 @@ export const photos = [
     "alt": "DSCF3617",
     "trip": "cdmx-2026",
     "filename": "DSCF3617.jpeg",
-    "uploadedAt": "2026-05-26T04:24:43.000Z"
+    "uploadedAt": "2026-05-26T04:24:43.000Z",
+    "width": 1280,
+    "height": 1130
   },
   {
     "id": "cdmx-2026-dscf3482",
@@ -1571,7 +1919,9 @@ export const photos = [
     "alt": "DSCF3482",
     "trip": "cdmx-2026",
     "filename": "DSCF3482.jpeg",
-    "uploadedAt": "2026-05-26T04:24:42.000Z"
+    "uploadedAt": "2026-05-26T04:24:42.000Z",
+    "width": 1236,
+    "height": 1280
   },
   {
     "id": "cdmx-2026-dscf3585",
@@ -1579,7 +1929,9 @@ export const photos = [
     "alt": "DSCF3585",
     "trip": "cdmx-2026",
     "filename": "DSCF3585.jpeg",
-    "uploadedAt": "2026-05-26T04:24:42.000Z"
+    "uploadedAt": "2026-05-26T04:24:42.000Z",
+    "width": 1280,
+    "height": 880
   },
   {
     "id": "cdmx-2026-dscf3586",
@@ -1587,7 +1939,9 @@ export const photos = [
     "alt": "DSCF3586",
     "trip": "cdmx-2026",
     "filename": "DSCF3586.jpeg",
-    "uploadedAt": "2026-05-26T04:24:42.000Z"
+    "uploadedAt": "2026-05-26T04:24:42.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "cdmx-2026-dscf3407",
@@ -1595,7 +1949,9 @@ export const photos = [
     "alt": "DSCF3407",
     "trip": "cdmx-2026",
     "filename": "DSCF3407.jpeg",
-    "uploadedAt": "2026-05-26T04:24:41.000Z"
+    "uploadedAt": "2026-05-26T04:24:41.000Z",
+    "width": 1280,
+    "height": 1137
   },
   {
     "id": "cdmx-2026-dscf3415",
@@ -1603,7 +1959,9 @@ export const photos = [
     "alt": "DSCF3415",
     "trip": "cdmx-2026",
     "filename": "DSCF3415.jpeg",
-    "uploadedAt": "2026-05-26T04:24:41.000Z"
+    "uploadedAt": "2026-05-26T04:24:41.000Z",
+    "width": 1280,
+    "height": 721
   },
   {
     "id": "cdmx-2026-dscf3434",
@@ -1611,7 +1969,9 @@ export const photos = [
     "alt": "DSCF3434",
     "trip": "cdmx-2026",
     "filename": "DSCF3434.jpeg",
-    "uploadedAt": "2026-05-26T04:24:41.000Z"
+    "uploadedAt": "2026-05-26T04:24:41.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "italy-2025-454c24ce-7aab-4f8e-9191-37fec14fd898-58951-00001551ed9adf18",
@@ -1659,7 +2019,9 @@ export const photos = [
     "alt": "DSCF6947",
     "trip": "italy-2025",
     "filename": "DSCF6947.jpeg",
-    "uploadedAt": "2026-05-15T05:00:04.000Z"
+    "uploadedAt": "2026-05-15T05:00:04.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "italy-2025-dscf7473",
@@ -1697,7 +2059,9 @@ export const photos = [
     "alt": "DSCF6968",
     "trip": "italy-2025",
     "filename": "DSCF6968.jpeg",
-    "uploadedAt": "2026-05-15T05:00:03.000Z"
+    "uploadedAt": "2026-05-15T05:00:03.000Z",
+    "width": 1280,
+    "height": 823
   },
   {
     "id": "italy-2025-dscf6969",
@@ -1705,7 +2069,9 @@ export const photos = [
     "alt": "DSCF6969",
     "trip": "italy-2025",
     "filename": "DSCF6969.jpeg",
-    "uploadedAt": "2026-05-15T05:00:03.000Z"
+    "uploadedAt": "2026-05-15T05:00:03.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "italy-2025-fb36560f-036e-4e0f-a89f-d30fa10efd5f-58951-000014328630aab2",
@@ -1713,7 +2079,9 @@ export const photos = [
     "alt": "FB36560F 036E 4E0F A89F D30FA10EFD5F 58951 000014328630AAB2",
     "trip": "italy-2025",
     "filename": "FB36560F-036E-4E0F-A89F-D30FA10EFD5F-58951-000014328630AAB2.jpeg",
-    "uploadedAt": "2026-05-15T05:00:03.000Z"
+    "uploadedAt": "2026-05-15T05:00:03.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "random-dscf6640",
@@ -1721,7 +2089,9 @@ export const photos = [
     "alt": "DSCF6640",
     "trip": "random",
     "filename": "DSCF6640.jpeg",
-    "uploadedAt": "2026-05-15T04:57:05.000Z"
+    "uploadedAt": "2026-05-15T04:57:05.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "california-2025-dscf6571",
@@ -1729,7 +2099,9 @@ export const photos = [
     "alt": "DSCF6571",
     "trip": "california-2025",
     "filename": "DSCF6571.jpeg",
-    "uploadedAt": "2026-05-15T04:56:42.000Z"
+    "uploadedAt": "2026-05-15T04:56:42.000Z",
+    "width": 854,
+    "height": 1280
   },
   {
     "id": "california-2025-dscf6583",
@@ -1737,7 +2109,9 @@ export const photos = [
     "alt": "DSCF6583",
     "trip": "california-2025",
     "filename": "DSCF6583.jpeg",
-    "uploadedAt": "2026-05-15T04:56:42.000Z"
+    "uploadedAt": "2026-05-15T04:56:42.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "california-2025-dscf6615",
@@ -1745,7 +2119,9 @@ export const photos = [
     "alt": "DSCF6615",
     "trip": "california-2025",
     "filename": "DSCF6615.jpeg",
-    "uploadedAt": "2026-05-15T04:56:42.000Z"
+    "uploadedAt": "2026-05-15T04:56:42.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "california-2025-dscf6764",
@@ -1753,7 +2129,9 @@ export const photos = [
     "alt": "DSCF6764",
     "trip": "california-2025",
     "filename": "DSCF6764.jpeg",
-    "uploadedAt": "2026-05-15T04:56:42.000Z"
+    "uploadedAt": "2026-05-15T04:56:42.000Z",
+    "width": 1280,
+    "height": 618
   },
   {
     "id": "nyc-2026-dandelions-spring-film-edit-v1",
@@ -1761,7 +2139,9 @@ export const photos = [
     "alt": "dandelions spring film edit v1",
     "trip": "nyc-2026",
     "filename": "dandelions_spring_film_edit_v1.jpeg",
-    "uploadedAt": "2026-05-15T04:44:29.000Z"
+    "uploadedAt": "2026-05-15T04:44:29.000Z",
+    "width": 1280,
+    "height": 854
   },
   {
     "id": "random-dscf6434",
@@ -1769,7 +2149,9 @@ export const photos = [
     "alt": "DSCF6434",
     "trip": "random",
     "filename": "DSCF6434.jpeg",
-    "uploadedAt": "2026-05-15T04:44:06.000Z"
+    "uploadedAt": "2026-05-15T04:44:06.000Z",
+    "width": 1113,
+    "height": 1280
   },
   {
     "id": "newzealand-2024-dscf4344-birds-edit-v2-natural-fullres",
@@ -1777,7 +2159,9 @@ export const photos = [
     "alt": "DSCF4344 birds edit v2 natural fullres",
     "trip": "newzealand-2024",
     "filename": "DSCF4344_birds_edit_v2_natural_fullres.jpeg",
-    "uploadedAt": "2026-05-06T00:28:47.000Z"
+    "uploadedAt": "2026-05-06T00:28:47.000Z",
+    "width": 1280,
+    "height": 981
   },
   {
     "id": "nyc-2026-dscf3141",

@@ -11,6 +11,9 @@ The `generate-photos.js` script:
 1. **Auto-detects** all folders in `s3://jeremyjpangphotos/gallery/`
 2. **Auto-generates** trip metadata from folder names (e.g., `italy-2025` → "Italy" + "2025")
 3. **Optionally loads** custom metadata from `trips-config.json` to override defaults
+4. **Reads photo dimensions** (including JPEG orientation) before generating the gallery, so lazy-loaded photos do not change height or move between columns
+
+Dimensions are cached in `portfolio-layout.json` with the S3 upload timestamp. New or replaced images are measured automatically. Commit this file along with `src/data/generatedPhotos.ts`. If an image cannot be measured, generation stops without replacing the existing gallery data. `bash scripts/update-photos.sh` runs the same generator.
 
 ## Adding New Photos
 
@@ -81,4 +84,7 @@ npm run generate-photos
 
 # Or directly
 node scripts/generate-photos.js
+
+# Check dimension caching, replaced files, and rotated JPEGs
+node --test scripts/photo-dimensions.test.js
 ```

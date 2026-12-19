@@ -8,6 +8,7 @@
 const { S3Client, ListObjectsV2Command } = require('@aws-sdk/client-s3');
 const fs = require('fs');
 const path = require('path');
+const { resolvePhotoDimensions } = require('./photo-dimensions');
 
 const BUCKET_NAME = 'jeremyjpangphotos';
 const S3_BASE_URL = `https://${BUCKET_NAME}.s3.us-east-2.amazonaws.com`;
@@ -100,13 +101,18 @@ function generateTripMetadata(tripSlug) {
 }
 
 async function listS3Objects(prefix) {
-  const command = new ListObjectsV2Command({
-    Bucket: BUCKET_NAME,
-    Prefix: prefix,
-  });
-
-  const response = await s3Client.send(command);
-  return response.Contents || [];
+  const objects = [];
+  let continuationToken;
+  do {
+    const response = await s3Client.send(new ListObjectsV2Command({
+      Bucket: BUCKET_NAME,
+      Prefix: prefix,
+      ContinuationToken: continuationToken,
+    }));
+    objects.push(...(response.Contents || []));
+    continuationToken = response.IsTruncated ? response.NextContinuationToken : undefined;
+  } while (continuationToken);
+  return objects;
 }
 
 function isImageFile(key) {
@@ -130,6 +136,24 @@ async function generatePhotosData() {
   const galleryObjects = await listS3Objects(GALLERY_PREFIX);
   const heroObjects = await listS3Objects(HERO_PREFIX);
 
+  // Reserve each photo's real aspect ratio before its lazy-loaded image arrives.
+  const dimensions = { ...portfolioLayout.dimensions };
+  const galleryImages = galleryObjects.filter((obj) => isImageFile(obj.Key)
+    && obj.Key.slice(GALLERY_PREFIX.length).includes('/'));
+  console.log(`Checking dimensions for ${galleryImages.length} photos...`);
+  for (let start = 0; start < galleryImages.length; start += 6) {
+    await Promise.all(galleryImages.slice(start, start + 6).map(async (obj) => {
+      const relativePath = obj.Key.slice(GALLERY_PREFIX.length);
+      const parts = relativePath.split('/');
+      const photoKey = getPhotoKey(parts[0], parts[parts.length - 1]);
+      dimensions[photoKey] = await resolvePhotoDimensions(
+        getS3ObjectUrl(obj.Key),
+        obj.LastModified?.toISOString?.() || '',
+        dimensions[photoKey],
+      );
+    }));
+  }
+
   // Group gallery images by trip
   const tripPhotos = {};
 
@@ -148,7 +172,7 @@ async function generatePhotosData() {
       tripPhotos[tripSlug] = [];
     }
 
-    const dimensions = portfolioLayout.dimensions?.[getPhotoKey(tripSlug, filename)] || {};
+    const photoDimensions = dimensions[getPhotoKey(tripSlug, filename)];
 
     tripPhotos[tripSlug].push({
       id: generatePhotoId(tripSlug, filename),
@@ -157,7 +181,8 @@ async function generatePhotosData() {
       trip: tripSlug,
       filename: filename,
       uploadedAt: obj.LastModified?.toISOString?.() || '',
-      ...dimensions,
+      width: photoDimensions.width,
+      height: photoDimensions.height,
     });
   });
 
@@ -223,6 +248,10 @@ export const photos = ${JSON.stringify(allPhotos, null, 2)};
 `;
 
   const outputPath = path.join(__dirname, '../src/data/generatedPhotos.ts');
+  // Write only after every photo has valid dimensions; keep the last working
+  // gallery intact if an image cannot be read.
+  fs.writeFileSync(path.join(__dirname, 'portfolio-layout.json'),
+    `${JSON.stringify({ ...portfolioLayout, dimensions }, null, 2)}\n`, 'utf-8');
   fs.writeFileSync(outputPath, output, 'utf-8');
 
   console.log(`\n✓ Generated ${outputPath}`);
