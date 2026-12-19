@@ -1,5 +1,5 @@
 // AUTO-GENERATED - DO NOT EDIT MANUALLY
-// Generated on: 2026-11-20T03:32:26.211Z
+// Generated on: 2026-12-19T16:00:52.786Z
 // Run 'node scripts/generate-photos.js' to regenerate
 
 export const S3_BASE_URL = 'https://jeremyjpangphotos.s3.us-east-2.amazonaws.com';
@@ -17,6 +17,15 @@ export const heroImages = [
 ];
 
 export const trips = [
+  {
+    "id": "nyc-2026-2",
+    "slug": "nyc-2026-2",
+    "name": "Nyc 2026 2",
+    "year": "",
+    "description": "Nyc 2026 2",
+    "count": 16,
+    "coverImage": "https://jeremyjpangphotos.s3.us-east-2.amazonaws.com/gallery/nyc-2026-2/DSCF3989.jpg"
+  },
   {
     "id": "france-2026",
     "slug": "france-2026",
@@ -164,6 +173,134 @@ export const trips = [
 ];
 
 export const photos = [
+  {
+    "id": "nyc-2026-2-dscf3989",
+    "src": "https://jeremyjpangphotos.s3.us-east-2.amazonaws.com/gallery/nyc-2026-2/DSCF3989.jpg",
+    "alt": "DSCF3989",
+    "trip": "nyc-2026-2",
+    "filename": "DSCF3989.jpg",
+    "uploadedAt": "2026-12-19T16:00:39.000Z"
+  },
+  {
+    "id": "nyc-2026-2-dscf3993",
+    "src": "https://jeremyjpangphotos.s3.us-east-2.amazonaws.com/gallery/nyc-2026-2/DSCF3993.jpg",
+    "alt": "DSCF3993",
+    "trip": "nyc-2026-2",
+    "filename": "DSCF3993.jpg",
+    "uploadedAt": "2026-12-19T16:00:39.000Z"
+  },
+  {
+    "id": "nyc-2026-2-dscf3878",
+    "src": "https://jeremyjpangphotos.s3.us-east-2.amazonaws.com/gallery/nyc-2026-2/DSCF3878.jpg",
+    "alt": "DSCF3878",
+    "trip": "nyc-2026-2",
+    "filename": "DSCF3878.jpg",
+    "uploadedAt": "2026-12-19T16:00:38.000Z"
+  },
+  {
+    "id": "nyc-2026-2-dscf3909",
+    "src": "https://jeremyjpangphotos.s3.us-east-2.amazonaws.com/gallery/nyc-2026-2/DSCF3909.jpg",
+    "alt": "DSCF3909",
+    "trip": "nyc-2026-2",
+    "filename": "DSCF3909.jpg",
+    "uploadedAt": "2026-12-19T16:00:38.000Z"
+  },
+  {
+    "id": "nyc-2026-2-dscf3937",
+    "src": "https://jeremyjpangphotos.s3.us-east-2.amazonaws.com/gallery/nyc-2026-2/DSCF3937.jpg",
+    "alt": "DSCF3937",
+    "trip": "nyc-2026-2",
+    "filename": "DSCF3937.jpg",
+    "uploadedAt": "2026-12-19T16:00:38.000Z"
+  },
+  {
+    "id": "nyc-2026-2-dscf3986",
+    "src": "https://jeremyjpangphotos.s3.us-east-2.amazonaws.com/gallery/nyc-2026-2/DSCF3986.jpg",
+    "alt": "DSCF3986",
+    "trip": "nyc-2026-2",
+    "filename": "DSCF3986.jpg",
+    "uploadedAt": "2026-12-19T16:00:38.000Z"
+  },
+  {
+    "id": "nyc-2026-2-dscf3839",
+    "src": "https://jeremyjpangphotos.s3.us-east-2.amazonaws.com/gallery/nyc-2026-2/DSCF3839.jpg",
+    "alt": "DSCF3839",
+    "trip": "nyc-2026-2",
+    "filename": "DSCF3839.jpg",
+    "uploadedAt": "2026-12-19T16:00:37.000Z"
+  },
+  {
+    "id": "nyc-2026-2-dscf3843",
+    "src": "https://jeremyjpangphotos.s3.us-east-2.amazonaws.com/gallery/nyc-2026-2/DSCF3843.jpg",
+    "alt": "DSCF3843",
+    "trip": "nyc-2026-2",
+    "filename": "DSCF3843.jpg",
+    "uploadedAt": "2026-12-19T16:00:37.000Z"
+  },
+  {
+    "id": "nyc-2026-2-dscf3845",
+    "src": "https://jeremyjpangphotos.s3.us-east-2.amazonaws.com/gallery/nyc-2026-2/DSCF3845.jpg",
+    "alt": "DSCF3845",
+    "trip": "nyc-2026-2",
+    "filename": "DSCF3845.jpg",
+    "uploadedAt": "2026-12-19T16:00:37.000Z"
+  },
+  {
+    "id": "nyc-2026-2-dscf3850",
+    "src": "https://jeremyjpangphotos.s3.us-east-2.amazonaws.com/gallery/nyc-2026-2/DSCF3850.jpg",
+    "alt": "DSCF3850",
+    "trip": "nyc-2026-2",
+    "filename": "DSCF3850.jpg",
+    "uploadedAt": "2026-12-19T16:00:37.000Z"
+  },
+  {
+    "id": "nyc-2026-2-dscf3877",
+    "src": "https://jeremyjpangphotos.s3.us-east-2.amazonaws.com/gallery/nyc-2026-2/DSCF3877.jpg",
+    "alt": "DSCF3877",
+    "trip": "nyc-2026-2",
+    "filename": "DSCF3877.jpg",
+    "uploadedAt": "2026-12-19T16:00:37.000Z"
+  },
+  {
+    "id": "nyc-2026-2-dscf3798",
+    "src": "https://jeremyjpangphotos.s3.us-east-2.amazonaws.com/gallery/nyc-2026-2/DSCF3798.jpg",
+    "alt": "DSCF3798",
+    "trip": "nyc-2026-2",
+    "filename": "DSCF3798.jpg",
+    "uploadedAt": "2026-12-19T16:00:36.000Z"
+  },
+  {
+    "id": "nyc-2026-2-dscf3817",
+    "src": "https://jeremyjpangphotos.s3.us-east-2.amazonaws.com/gallery/nyc-2026-2/DSCF3817.jpg",
+    "alt": "DSCF3817",
+    "trip": "nyc-2026-2",
+    "filename": "DSCF3817.jpg",
+    "uploadedAt": "2026-12-19T16:00:36.000Z"
+  },
+  {
+    "id": "nyc-2026-2-dscf3820",
+    "src": "https://jeremyjpangphotos.s3.us-east-2.amazonaws.com/gallery/nyc-2026-2/DSCF3820.jpg",
+    "alt": "DSCF3820",
+    "trip": "nyc-2026-2",
+    "filename": "DSCF3820.jpg",
+    "uploadedAt": "2026-12-19T16:00:36.000Z"
+  },
+  {
+    "id": "nyc-2026-2-dscf3826",
+    "src": "https://jeremyjpangphotos.s3.us-east-2.amazonaws.com/gallery/nyc-2026-2/DSCF3826.jpg",
+    "alt": "DSCF3826",
+    "trip": "nyc-2026-2",
+    "filename": "DSCF3826.jpg",
+    "uploadedAt": "2026-12-19T16:00:36.000Z"
+  },
+  {
+    "id": "nyc-2026-2-dscf3791",
+    "src": "https://jeremyjpangphotos.s3.us-east-2.amazonaws.com/gallery/nyc-2026-2/DSCF3791.jpg",
+    "alt": "DSCF3791",
+    "trip": "nyc-2026-2",
+    "filename": "DSCF3791.jpg",
+    "uploadedAt": "2026-12-19T16:00:35.000Z"
+  },
   {
     "id": "france-2026-db1aa521-4fcc-49e8-bf87-c41e5e609d05-1-201-a-2",
     "src": "https://jeremyjpangphotos.s3.us-east-2.amazonaws.com/gallery/france-2026/DB1AA521-4FCC-49E8-BF87-C41E5E609D05_1_201_a-2.jpg",
